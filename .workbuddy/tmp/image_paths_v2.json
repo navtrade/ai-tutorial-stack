@@ -1,0 +1,42 @@
+{
+  "nlp": {
+    "14": "/images/nlp/nlp-01.png",
+    "18": "/images/nlp/nlp-02.png",
+    "22": "/images/nlp/nlp-03.png",
+    "26": "/images/nlp/nlp-04.png",
+    "30": "/images/nlp/nlp-05.png",
+    "37": "/images/nlp/nlp-06.png",
+    "40": "/images/nlp/nlp-07.png",
+    "47": "/images/nlp/nlp-08.png",
+    "52": "/images/nlp/nlp-09.png",
+    "68": "/images/nlp/nlp-10.png",
+    "70": "/images/nlp/nlp-11.png",
+    "72": "/images/nlp/nlp-12.png",
+    "74": "/images/nlp/nlp-13.png"
+  },
+  "dl": {
+    "8": "/images/dl/dl-01.png",
+    "11": "/images/dl/dl-02.png",
+    "28": "/images/dl/dl-03.png",
+    "35": "/images/dl/dl-04.png",
+    "37": "/images/dl/dl-05.png",
+    "45": "/images/dl/dl-06.png",
+    "49": "/images/dl/dl-07.png",
+    "61": "/images/dl/dl-08.png",
+    "70": "/images/dl/dl-09.png",
+    "80": "/images/dl/dl-10.png",
+    "90": "/images/dl/dl-11.png",
+    "98": "/images/dl/dl-12.png",
+    "119": "/images/dl/dl-13.png",
+    "122": "/images/dl/dl-14.png",
+    "126": "/images/dl/dl-15.png",
+    "130": "/images/dl/dl-16.png",
+    "133": "/images/dl/dl-17.png",
+    "136": "/images/dl/dl-18.png",
+    "139": "/images/dl/dl-19.png",
+    "154": "/images/dl/dl-20.png",
+    "159": "/images/dl/dl-21.png",
+    "174": "/images/dl/dl-22.png",
+    "177": "/images/dl/dl-23.png"
+  }
+}

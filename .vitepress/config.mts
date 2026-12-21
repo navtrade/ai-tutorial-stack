@@ -12,19 +12,38 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
+      { text: '首页', link: '/' },
+      { text: 'NLP 教程', link: '/nlp/01-introduction' },
+      { text: '深度学习教程', link: '/deep-learning/01-overview' }
     ],
 
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
+    sidebar: {
+      '/nlp/': [
+        {
+          text: 'NLP 教程',
+          items: [
+            { text: '导论与环境准备', link: '/nlp/01-introduction' }
+          ]
+        }
+      ],
+      '/deep-learning/': [
+        {
+          text: '深度学习教程',
+          items: [
+            { text: '概述与神经网络基础', link: '/deep-learning/01-overview' }
+          ]
+        }
+      ],
+      '/': [
+        {
+          text: '示例',
+          items: [
+            { text: 'Markdown Examples', link: '/markdown-examples' },
+            { text: 'Runtime API Examples', link: '/api-examples' }
+          ]
+        }
+      ]
+    },
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
