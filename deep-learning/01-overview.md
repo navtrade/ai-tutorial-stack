@@ -10,9 +10,9 @@
 
 人脑中有很多相互连接的神经元，当大脑处理信息时，这些神经元之间通过电信号和化学物质相互作用，在大脑的不同区域之间传递信息。神经网络使用人工神经元模仿这种生物现象，这些人工神经元由称为节点的软件模块构成，使用数值计算来进行通信和传递信息。
 
-![深度学习与神经网络](/images/dl/chapter-01/dl-01.png)
+![深度学习与神经网络](../public/images/dl/chapter-01/dl-01.png)
 
-![人工神经元示意](/images/dl/chapter-01/dl-02.png)
+![人工神经元示意](../public/images/dl/chapter-01/dl-02.png)
 
 ### 2. 深度学习的特点
 
@@ -42,17 +42,17 @@
 
 轴突将刺激传到末端的突触，电信号触发突触上面的电压敏感蛋白，把一个内含神经递质的小泡（突触小体）推到突触的膜上，从而释放出突触小体中的神经递质。这些化学物质会扩散到其它神经元的树突或轴突上。
 
-![生物神经元结构](/images/dl/chapter-02/dl-03.png)
+![生物神经元结构](../public/images/dl/chapter-02/dl-03.png)
 
 #### 基本概念和结构
 
 人工神经网络（Artificial Neural Network，ANN）简称神经网络（NN），是一种模仿生物神经网络结构和功能的计算模型。大多数情况下人工神经网络能在外界信息的基础上改变内部结构，是一种自适应系统（adaptive system），通俗地讲就是具备学习功能。
 
-![神经元结构](/images/dl/chapter-02/dl-04.png)
+![神经元结构](../public/images/dl/chapter-02/dl-04.png)
 
 人工神经网络中的神经元，一般可以对多个输入进行加权求和，再经过特定的“激活函数”转换后输出。
 
-![多层神经网络](/images/dl/chapter-02/dl-05.png)
+![多层神经网络](../public/images/dl/chapter-02/dl-05.png)
 
 使用多个神经元就可以构建多层神经网络：最左边的一列神经元都表示输入，称为**输入层**；最右边一列表示网络的输出，称为**输出层**；输入层与输出层之间的层统称为**中间层（隐藏层）**。
 
@@ -66,7 +66,7 @@
 
 感知机（Perceptron）是二分类模型，接收多个信号，输出一个信号。感知机的信号只有 0、1 两种取值。下图是一个接收两个输入信号的感知机的例子：
 
-![两个输入信号的感知机](/images/dl/chapter-02/dl-06.png)
+![两个输入信号的感知机](../public/images/dl/chapter-02/dl-06.png)
 
 x1、x2 是输入信号，y 是输出信号，w1、w2 是权重，○ 称为神经元或节点。输入信号被送往神经元时，会分别乘以固定的权重。神经元会计算传送过来的信号的总和，只有当这个总和超过某个界限值时才会输出 1，也称之为神经元被激活。
 
@@ -77,7 +77,7 @@ y = 1    b + w1*x1 + w2*x2 >  0
 
 这里将界限的阈值设为 0。除了权重 w1、w2 之外，还可以增加一个参数 b，被称为**偏置**。
 
-![带偏置的感知机](/images/dl/chapter-02/dl-07.png)
+![带偏置的感知机](../public/images/dl/chapter-02/dl-07.png)
 
 感知机的多个输入信号都有各自的权重，这些权重发挥着控制各个信号重要性的作用，权重越大，对应信号的重要性越高。偏置则可以用来控制神经元被激活的容易程度。
 
@@ -107,7 +107,7 @@ y = h(a)                   （2.5）
 
 这里，我们将输入信号和偏置的加权总和记作 a。
 
-![带激活函数的神经元](/images/dl/chapter-02/dl-08.png)
+![带激活函数的神经元](../public/images/dl/chapter-02/dl-08.png)
 
 h(x) 可以将输入信号的加权总和转换为输出信号，起到“激活神经元”的作用，所以被称为**激活函数**。
 
@@ -129,7 +129,7 @@ f(x)  = 0,  x < 0
 f'(x) = 0
 ```
 
-![阶跃函数](/images/dl/chapter-02/dl-09.png)
+![阶跃函数](../public/images/dl/chapter-02/dl-09.png)
 
 阶跃函数的导数恒为 0。
 
@@ -157,7 +157,7 @@ f(x)  = 1 / (1 + e^(-x))
 f'(x) = f(x) * (1 - f(x))
 ```
 
-![Sigmoid 函数](/images/dl/chapter-02/dl-10.png)
+![Sigmoid 函数](../public/images/dl/chapter-02/dl-10.png)
 
 Sigmoid（也叫 Logistic 函数）是平滑的、可微的，能将任意输入映射到区间 (0, 1)。常用于二分类的输出层。但因其涉及指数运算，计算量相对较高。
 
@@ -179,7 +179,7 @@ f(x)  = (1 - e^(-2x)) / (1 + e^(-2x))
 f'(x) = 1 - f(x)^2
 ```
 
-![Tanh 函数](/images/dl/chapter-02/dl-11.png)
+![Tanh 函数](../public/images/dl/chapter-02/dl-11.png)
 
 Tanh（双曲正切）将输入映射到区间 (-1, 1)，其关于原点中心对称，常用在隐藏层。
 
@@ -197,7 +197,7 @@ f'(x) = 0,  x <= 0
 
 注意：x = 0 时 ReLU 函数不可导，此时我们默认使用左侧的函数。
 
-![ReLU 函数](/images/dl/chapter-02/dl-12.png)
+![ReLU 函数](../public/images/dl/chapter-02/dl-12.png)
 
 ReLU（Rectified Linear Unit，修正线性单元）会将小于 0 的输入转换为 0，大于等于 0 的输入则保持不变。ReLU 定义简单，计算量小，常用于隐藏层。
 
@@ -271,7 +271,7 @@ def softmax(x):
 f(x) = x,   f'(x) = 1
 ```
 
-![Identity 函数](/images/dl/chapter-02/dl-13.png)
+![Identity 函数](../public/images/dl/chapter-02/dl-13.png)
 
 ##### Leaky ReLU
 
@@ -282,7 +282,7 @@ f'(x) = α,    x <= 0
         1,    x >  0
 ```
 
-![Leaky ReLU](/images/dl/chapter-02/dl-14.png)
+![Leaky ReLU](../public/images/dl/chapter-02/dl-14.png)
 
 ##### PReLU（Parametric Rectified Linear Unit）
 
@@ -295,7 +295,7 @@ f'(x) = α,    x <= 0
 
 这里 α 是一个可训练的参数，而非固定的常数。
 
-![PReLU](/images/dl/chapter-02/dl-15.png)
+![PReLU](../public/images/dl/chapter-02/dl-15.png)
 
 ##### RReLU（Randomized Leaky ReLU）
 
@@ -308,7 +308,7 @@ f'(x) = α,    x <= 0
 
 这里 α 是一个在训练时从一个均匀分布中随机选择的参数。
 
-![RReLU](/images/dl/chapter-02/dl-16.png)
+![RReLU](../public/images/dl/chapter-02/dl-16.png)
 
 ##### ELU（Exponential Linear Unit）
 
@@ -319,7 +319,7 @@ f'(x) = α*e^x,         x <= 0
         1,             x >  0
 ```
 
-![ELU](/images/dl/chapter-02/dl-17.png)
+![ELU](../public/images/dl/chapter-02/dl-17.png)
 
 ##### Swish（也称 Sigmoid Linear Unit，SiLU）
 
@@ -327,7 +327,7 @@ f'(x) = α*e^x,         x <= 0
 f(x) = x / (1 + e^(-x))
 ```
 
-![Swish](/images/dl/chapter-02/dl-18.png)
+![Swish](../public/images/dl/chapter-02/dl-18.png)
 
 ##### Softplus
 
@@ -336,7 +336,7 @@ f(x)  = ln(1 + e^x)
 f'(x) = 1 / (1 + e^(-x))
 ```
 
-![Softplus](/images/dl/chapter-02/dl-19.png)
+![Softplus](../public/images/dl/chapter-02/dl-19.png)
 
 #### 如何选择激活函数
 
@@ -362,7 +362,7 @@ f'(x) = 1 / (1 + e^(-x))
 
 我们这里以一个三层神经网络为例，实现从输入到输出的处理计算，这个过程就是**前向传播（forward）**。
 
-![三层神经网络](/images/dl/chapter-02/dl-20.png)
+![三层神经网络](../public/images/dl/chapter-02/dl-20.png)
 
 简单起见，我们的输入层（第 0 层）有 2 个神经元；第 1 个隐藏层（第 1 层）有 3 个神经元；第 2 个隐藏层（第 2 层）有 2 个神经元；输出层（第 3 层）有 2 个神经元。
 
@@ -372,7 +372,7 @@ f'(x) = 1 / (1 + e^(-x))
 
 ##### 输入层（第 0 层）→ 第 1 层
 
-![输入层到第 1 层的信号传递](/images/dl/chapter-02/dl-21.png)
+![输入层到第 1 层的信号传递](../public/images/dl/chapter-02/dl-21.png)
 
 权重和神经元的上标 (1) 表示网络层号。而下标对于神经元来说，就是这一层内的“索引号”；对于权重来说则包含两个数字，分别代表前一层和后一层神经元的索引号。所以 w21(1) 就表示这是第 1 层的权重（输入层到第 1 层），并且是从第 2 个输入节点到第 1 层第 1 个节点。偏置的下标只有 1 个，因为前一层的偏置节点只有一个。
 
@@ -409,13 +409,13 @@ W(1) = [ w11(1)  w12(1)  w13(1) ]
 
 第 1 层到第 2 层的处理类似，权重参数应该是一个 3×2 的矩阵。
 
-![第 1 层到第 2 层的信号传递](/images/dl/chapter-02/dl-22.png)
+![第 1 层到第 2 层的信号传递](../public/images/dl/chapter-02/dl-22.png)
 
 ##### 第 2 层 → 输出层（第 3 层）
 
 第 2 层到输出层的处理也类似，权重参数为 2×2 的矩阵；不过输出层的激活函数一般与隐藏层是不同的，这里用 σ() 表示。
 
-![第 2 层到输出层的信号传递](/images/dl/chapter-02/dl-23.png)
+![第 2 层到输出层的信号传递](../public/images/dl/chapter-02/dl-23.png)
 
 #### 代码实现
 

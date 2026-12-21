@@ -18,7 +18,7 @@
 
 常见应用：情感分析（判断评价是正面还是负面）、垃圾邮件识别、新闻主题分类等。
 
-![文本分类任务示意](/images/nlp/chapter-01/nlp-01.png)
+![文本分类任务示意](../public/images/nlp/chapter-01/nlp-01.png)
 
 #### 序列标注
 
@@ -26,7 +26,7 @@
 
 常见应用：命名实体识别，找出人名、地名、手机号码等。
 
-![序列标注任务示意](/images/nlp/chapter-01/nlp-02.png)
+![序列标注任务示意](../public/images/nlp/chapter-01/nlp-02.png)
 
 #### 文本生成
 
@@ -34,7 +34,7 @@
 
 常见应用：自动写作、摘要生成、智能回复、对话系统等。
 
-![文本生成任务示意](/images/nlp/chapter-01/nlp-03.png)
+![文本生成任务示意](../public/images/nlp/chapter-01/nlp-03.png)
 
 #### 信息抽取
 
@@ -42,7 +42,7 @@
 
 常见应用：给出一段文本和一个问题，从中抽取答案。
 
-![信息抽取任务示意](/images/nlp/chapter-01/nlp-04.png)
+![信息抽取任务示意](../public/images/nlp/chapter-01/nlp-04.png)
 
 #### 文本转换
 
@@ -50,7 +50,7 @@
 
 常见应用：机器翻译、摘要生成等。
 
-![文本转换任务示意](/images/nlp/chapter-01/nlp-05.png)
+![文本转换任务示意](../public/images/nlp/chapter-01/nlp-05.png)
 
 ### 3. 技术演进历史
 
@@ -60,11 +60,11 @@
 
 - **Georgetown-IBM 实验**：1954 年进行，由乔治城大学和 IBM 联合开发，实验演示了将 60 多个俄语句子完全自动翻译成英语。
 
-  ![Georgetown-IBM 实验](/images/nlp/chapter-01/nlp-06.png)
+  ![Georgetown-IBM 实验](../public/images/nlp/chapter-01/nlp-06.png)
 
 - **ELIZA 聊天机器人**：1966 年由约瑟夫·魏岑鲍姆（Joseph Weizenbaum）开发，目标是模拟一位心理医生，模仿“倾听式对话”，是世界上最早的聊天机器人。
 
-  ![ELIZA 聊天机器人](/images/nlp/chapter-01/nlp-07.png)
+  ![ELIZA 聊天机器人](../public/images/nlp/chapter-01/nlp-07.png)
 
 #### 统计方法阶段
 
@@ -74,7 +74,7 @@
 
   核心思想是一个词出现的概率只取决于它前面 N-1 个词。例如 Bigram（2-gram）模型假设每个词只与它前面的一个词有关；Trigram（3-gram）模型则考虑前两个词。
 
-  ![N-gram 模型](/images/nlp/chapter-01/nlp-08.png)
+  ![N-gram 模型](../public/images/nlp/chapter-01/nlp-08.png)
 
 #### 机器学习阶段
 
@@ -82,7 +82,7 @@
 
 - **基于词袋模型与逻辑回归的文本分类示例**
 
-  ![词袋模型与逻辑回归](/images/nlp/chapter-01/nlp-09.png)
+  ![词袋模型与逻辑回归](../public/images/nlp/chapter-01/nlp-09.png)
 
 词袋模型通过统计词频来表示文本，虽直接且简单，但它有一个明显的局限——完全忽略了词语的顺序。
 
@@ -115,19 +115,19 @@
 
 - **RNN（Recurrent Neural Network）**
 
-  ![RNN](/images/nlp/chapter-01/nlp-10.png)
+  ![RNN](../public/images/nlp/chapter-01/nlp-10.png)
 
 - **LSTM（Long Short-Term Memory）**
 
-  ![LSTM](/images/nlp/chapter-01/nlp-11.png)
+  ![LSTM](../public/images/nlp/chapter-01/nlp-11.png)
 
 - **GRU（Gated Recurrent Unit）**
 
-  ![GRU](/images/nlp/chapter-01/nlp-12.png)
+  ![GRU](../public/images/nlp/chapter-01/nlp-12.png)
 
 - **Transformer**
 
-  ![Transformer](/images/nlp/chapter-01/nlp-13.png)
+  ![Transformer](../public/images/nlp/chapter-01/nlp-13.png)
 
 ## 二、环境准备
 

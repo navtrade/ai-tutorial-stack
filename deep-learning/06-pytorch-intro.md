@@ -18,7 +18,7 @@ PyTorch分为CPU和GPU版本。
 
 PyTorch选择安装版本页面：https://pytorch.org/get-started/locally/。
 
-![图示](/images/dl/chapter-06/ch06-01.png)
+![图示](../public/images/dl/chapter-06/ch06-01.png)
 
 ### CPU版本PyTorch安装
 
@@ -28,7 +28,7 @@ PyTorch选择安装版本页面：https://pytorch.org/get-started/locally/。
 
 手动下载whl时，需要注意PyTorch与torchvision之间版本对应关系。可以到https://github.com/pytorch/vision或https://pytorch.org/get-started/previous-versions/查看。
 
-![图示](/images/dl/chapter-06/ch06-02.png)
+![图示](../public/images/dl/chapter-06/ch06-02.png)
 
 ### GPU版本PyTorch安装
 
@@ -42,7 +42,7 @@ PyTorch选择安装版本页面：https://pytorch.org/get-started/locally/。
 
 对于N卡，需要计算能力（compute capability）≥3.0。
 
-![图示](/images/dl/chapter-06/ch06-03.png)
+![图示](../public/images/dl/chapter-06/ch06-03.png)
 
 可在https://developer.nvidia.cn/cuda-gpus#compute查看GPU计算能力。
 
@@ -54,23 +54,23 @@ CUDA（Compute Unified Device Architecture）是NVIDIA开发的并行计算平�
 
 打开NVIDIA控制面板→系统信息→组件，查看NVCUDA64.DLL的产品名称栏，可查看驱动程序支持的最高CUDA版本。
 
-![图示](/images/dl/chapter-06/ch06-04.png)
+![图示](../public/images/dl/chapter-06/ch06-04.png)
 
 或在命令行中输入nvidia-smi，在CUDA Version栏查看支持的最高CUDA版本。
 
-![图示](/images/dl/chapter-06/ch06-05.png)
+![图示](../public/images/dl/chapter-06/ch06-05.png)
 
 根据PyTorch版本选择CUDA版本
 
 需要安装特定版本的CUDA版本，才能使用特定版本的PyTorch。在PyTorch下载页面可查看该版本PyTorch支持的CUDA版本。
 
-![图示](/images/dl/chapter-06/ch06-06.png)
+![图示](../public/images/dl/chapter-06/ch06-06.png)
 
 或在https://download.pytorch.org/whl/torch/查看过往版本PyTorch支持的CUDA版本。
 
 例如：
 
-![图示](/images/dl/chapter-06/ch06-07.png)
+![图示](../public/images/dl/chapter-06/ch06-07.png)
 
 此处的cu126表示支持CUDA12.6版本。
 
@@ -80,39 +80,39 @@ NVIDIA官网通常只展示最新的CUDA版本，过往CUDA版本可在https://d
 
 选择相应CUDA版本后，选择要安装的平台，Installer Type安装方式选择exe(local)本地安装。
 
-![图示](/images/dl/chapter-06/ch06-08.png)
+![图示](../public/images/dl/chapter-06/ch06-08.png)
 
 双击.exe文件进行安装，首先需要输入临时解压路径，临时解压路径在安装结束后会自动被删除，保持默认即可。点击OK。
 
-![图示](/images/dl/chapter-06/ch06-09.png)
+![图示](../public/images/dl/chapter-06/ch06-09.png)
 
 若在系统检查环节提示“您正在安装老版本的驱动程序…”，说明安装包中包含的驱动程序版本比当前已安装的驱动程序的版本旧，可忽略。点击继续。
 
-![图示](/images/dl/chapter-06/ch06-10.png)
+![图示](../public/images/dl/chapter-06/ch06-10.png)
 
 同意安装协议并继续。
 
-![图示](/images/dl/chapter-06/ch06-11.png)
+![图示](../public/images/dl/chapter-06/ch06-11.png)
 
 选择精简，会安装所有组件并覆盖现有驱动程序。点击下一步。
 
-![图示](/images/dl/chapter-06/ch06-12.png)
+![图示](../public/images/dl/chapter-06/ch06-12.png)
 
 如果出现以下提示，表明缺少Visual Studio，部分组件不能正常工作。不用在意，选择I understand…。点击Next。
 
-![图示](/images/dl/chapter-06/ch06-13.png)
+![图示](../public/images/dl/chapter-06/ch06-13.png)
 
 点击下一步。
 
-![图示](/images/dl/chapter-06/ch06-14.png)
+![图示](../public/images/dl/chapter-06/ch06-14.png)
 
 安装完成，点击关闭。
 
-![图示](/images/dl/chapter-06/ch06-15.png)
+![图示](../public/images/dl/chapter-06/ch06-15.png)
 
 可在命令行使用nvcc --version查看CUDA版本信息。
 
-![图示](/images/dl/chapter-06/ch06-16.png)
+![图示](../public/images/dl/chapter-06/ch06-16.png)
 
 ##### PyTorch安装
 
@@ -124,7 +124,7 @@ NVIDIA官网通常只展示最新的CUDA版本，过往CUDA版本可在https://d
 
 在官网https://pytorch.org/get-started选择要安装的版本，复制命令，在命令行中执行以安装PyTorch。
 
-![图示](/images/dl/chapter-06/ch06-17.png)
+![图示](../public/images/dl/chapter-06/ch06-17.png)
 
 若安装速度较慢或安装失败，可配置pip的国内镜像源pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple。
 
@@ -1582,7 +1582,7 @@ PyTorch具有一个内置的微分引擎torch.autograd以支持计算图的梯�
 
 考虑最简单的单层神经网络，具有输入x、参数w、偏置b以及损失函数：
 
-![图示](/images/dl/chapter-06/ch06-18.png)
+![图示](../public/images/dl/chapter-06/ch06-18.png)
 
 ```python
 import torch
@@ -1858,4 +1858,4 @@ plt.show()
 ```
 
 
-![图示](/images/dl/chapter-06/ch06-19.png)
+![图示](../public/images/dl/chapter-06/ch06-19.png)

@@ -15,7 +15,7 @@ fx=11+e-x
 
 f'x=11+e-x1-11+e-x=fx1-fx
 
-![图示](/images/dl/chapter-07/ch07-01.png)
+![图示](../public/images/dl/chapter-07/ch07-01.png)
 
 Sigmoid函数与其导数图像绘制代码：
 
@@ -81,7 +81,7 @@ fx=1-e-2x1+e-2x
 
 f'x=1-1-e-2x1+e-2x2=1-f2x
 
-![图示](/images/dl/chapter-07/ch07-02.png)
+![图示](../public/images/dl/chapter-07/ch07-02.png)
 
 Tanh函数与其导数图像绘制代码：
 
@@ -147,7 +147,7 @@ f'x=0,x≤01,x&gt;0
 
 注意：x=0时ReLU函数不可导，此时我们默认使用左侧的函数。
 
-![图示](/images/dl/chapter-07/ch07-03.png)
+![图示](../public/images/dl/chapter-07/ch07-03.png)
 
 ReLU函数与其导数图像绘制代码：
 
@@ -453,7 +453,7 @@ print("Dropout后：", dropout(x))
 - forward：根据输入进行前向传播，并返回输出。计算其输出关于输入的梯度，可通过其反向传播函数进行访问（通常自动发生）。forward方法是每次调用的具体实现。
 接下来使用PyTorch实现下图的神经网络：
 
-![图示](/images/dl/chapter-07/ch07-04.png)
+![图示](../public/images/dl/chapter-07/ch07-04.png)
 
 第1个隐藏层：使用Xavier正态分布初始化权重，激活函数使用Tanh。
 
@@ -588,7 +588,7 @@ from torchsummary import summary
 
 summary(model, input_size=(3,), batch_size=10, device="cpu")
 
-![图示](/images/dl/chapter-07/ch07-05.png)
+![图示](../public/images/dl/chapter-07/ch07-05.png)
 
 以第1个隐藏层为例：每个节点有3个权重与1个偏置，计4个参数，4个节点共计16个参数。
 
@@ -792,7 +792,7 @@ L=1ni=1nyi-yi
 ```
 
 
-![图示](/images/dl/chapter-07/ch07-06.png)
+![图示](../public/images/dl/chapter-07/ch07-06.png)
 
 L1 Loss对异常值鲁棒，但在0点处不可导。
 
@@ -808,7 +808,7 @@ L=1ni=1nyi-yi2
 ```
 
 
-![图示](/images/dl/chapter-07/ch07-07.png)
+![图示](../public/images/dl/chapter-07/ch07-07.png)
 
 L2 Loss对异常值敏感，遇到异常值时易发生梯度爆炸。
 
@@ -821,7 +821,7 @@ L2 Loss对异常值敏感，遇到异常值时易发生梯度爆炸。
 
 Smooth L1=12yi-yi2,yi-yi&lt;1yi-yi-12,yi-yi≥1
 
-![图示](/images/dl/chapter-07/ch07-08.png)
+![图示](../public/images/dl/chapter-07/ch07-08.png)
 
 当误差较小时（yi-yi&lt;1）使用L2 Loss，使得损失函数平滑可导。当误差较大时（yi-yi≥1）使用L1 Loss降低异常值的影响。
 
@@ -1137,7 +1137,7 @@ plt.show()
 - gamma：衰减的比例
 例如，使学习率每隔20 epoch衰减为之前的0.7：
 
-![图示](/images/dl/chapter-07/ch07-09.png)
+![图示](../public/images/dl/chapter-07/ch07-09.png)
 
 ```python
 import torch
@@ -1242,7 +1242,7 @@ plt.show()
 - gamma：衰减的比例
 例如，使学习率在epoch达到[10,50,200]时衰减为之前的0.7：
 
-![图示](/images/dl/chapter-07/ch07-10.png)
+![图示](../public/images/dl/chapter-07/ch07-10.png)
 
 ```python
 import torch
@@ -1346,7 +1346,7 @@ plt.show()
 - gamma：底数，学习率←学习率×gammaepoch
 例如，使学习率以0.99为底数，epoch为指数衰减：
 
-![图示](/images/dl/chapter-07/ch07-11.png)
+![图示](../public/images/dl/chapter-07/ch07-11.png)
 
 ```python
 import torch
@@ -1777,7 +1777,7 @@ W←W-ηvh
 - η：学习率
 - α1、α2：一次动量系数和二次动量系数
 - t：迭代次数，从1开始
-![图示](/images/dl/chapter-07/ch07-12.png)
+![图示](../public/images/dl/chapter-07/ch07-12.png)
 
 可以通过torch.optim. Adam ()并设置betas权重参数元组，其中包含两个权重参数，来使用Adam。
 
@@ -1947,9 +1947,9 @@ plt.show()
 
 使用House Prices数据集：https://www.kaggle.com/c/house-prices-advanced-regression-techniques。
 
-![图示](/images/dl/chapter-07/ch07-13.png)
+![图示](../public/images/dl/chapter-07/ch07-13.png)
 
-![图示](/images/dl/chapter-07/ch07-14.png)
+![图示](../public/images/dl/chapter-07/ch07-14.png)
 
 ### 导入所需的模块
 

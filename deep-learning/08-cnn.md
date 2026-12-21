@@ -10,7 +10,7 @@
 
 CNN中新出现了卷积层（Convolution层）和池化层（Pooling层），下图是一个CNN的结构：
 
-![图示](/images/dl/chapter-08/ch08-01.png)
+![图示](../public/images/dl/chapter-08/ch08-01.png)
 
 卷积层用于提取输入数据的局部特征。
 
@@ -22,7 +22,7 @@ CNN中新出现了卷积层（Convolution层）和池化层（Pooling层），�
 
 在全连接层中，相邻层的神经元全部连接在一起，输出的数量可以任意决定，但是却忽视了数据的形状。比如，输入数据为图像时，图像通常是长、宽、通道方向上的3维数据，但是向全连接层输入时却需要将其拉平为1维数据，这种情况下3维形状的数据中的空间信息可能被全连接层忽视掉。
 
-![图示](/images/dl/chapter-08/ch08-02.png)
+![图示](../public/images/dl/chapter-08/ch08-02.png)
 
 而卷积层可以保持数据形状不变，即接收3维形状的输入数据后同样以3维形状将数据输出至下一层。在CNN中，卷积层的输入输出数据也称为特征图（feature map）。
 
@@ -30,21 +30,21 @@ CNN中新出现了卷积层（Convolution层）和池化层（Pooling层），�
 
 卷积层对数据进行卷积运算，卷积运算相当于图像处理中的滤波器运算。
 
-![图示](/images/dl/chapter-08/ch08-03.png)
+![图示](../public/images/dl/chapter-08/ch08-03.png)
 
 对于输入数据，卷积运算以一定间隔滑动卷积核的窗口并应用。将各个位置上卷积核的元素和输入的对应元素相乘，然后再求和（也称为乘积累加运算、矩阵的内积）。
 
-![图示](/images/dl/chapter-08/ch08-04.png)
+![图示](../public/images/dl/chapter-08/ch08-04.png)
 
 CNN中，卷积核的参数对应之前的权重。并且CNN中也存在偏置。
 
-![图示](/images/dl/chapter-08/ch08-05.png)
+![图示](../public/images/dl/chapter-08/ch08-05.png)
 
 ### 填充
 
 在进行卷积层的处理之前，有时要向输入数据的周围填入固定的数据（比如0），这称为填充（padding）。例如，对形状为4×4的数据进行幅度为1的填充，即用幅度为1、值为0的数据填充周围：
 
-![图示](/images/dl/chapter-08/ch08-06.png)
+![图示](../public/images/dl/chapter-08/ch08-06.png)
 
 可以看到，4×4的数据进行幅度为1的填充后形状变为6×6，再经过卷积后数据的形状为4×4。使用填充主要目的是为了调整输出数据的形状大小，避免多次卷积后数据形状大小过小导致无法继续进行卷积运算。运用填充可以令数据形状在经过卷积运算后保持不变。
 
@@ -54,9 +54,9 @@ CNN中，卷积核的参数对应之前的权重。并且CNN中也存在偏置�
 
 之前的例子中步幅都为1，下面我们进行步幅为3的卷积运算：
 
-![图示](/images/dl/chapter-08/ch08-07.png)
+![图示](../public/images/dl/chapter-08/ch08-07.png)
 
-![图示](/images/dl/chapter-08/ch08-08.png)
+![图示](../public/images/dl/chapter-08/ch08-08.png)
 
 可以看到填充和步幅都会影响输出数据的形状大小。增大填充，输出数据形状大小会变大；增大步幅，输出数据形状大小会变小。让我们分析一下给定填充和步幅如何计算输出数据的形状大小。
 
@@ -84,23 +84,23 @@ OH=OW=4+2-33+1=2
 
 图像是3维数据，除了长、宽外还需要处理通道方向。在3维数据的卷积运算中，输入数据的通道数和卷积核的通道数须设为相同的值。当有多个通道时，会按通道进行输入数据和卷积核的卷积运算，并将结果相加得到输出数据。
 
-![图示](/images/dl/chapter-08/ch08-09.png)
+![图示](../public/images/dl/chapter-08/ch08-09.png)
 
 使用1个形状为C,FH,FW的卷积核，对形状为C,H,W的输入数据进行卷积运算，输出1张形状为OH,OW特征图，即输出的通道数为1。
 
-![图示](/images/dl/chapter-08/ch08-10.png)
+![图示](../public/images/dl/chapter-08/ch08-10.png)
 
 若想在通道方向获得多个卷积运算的输出，需要使用多个卷积核。
 
-![图示](/images/dl/chapter-08/ch08-11.png)
+![图示](../public/images/dl/chapter-08/ch08-11.png)
 
 使用FN个卷积核，输出特征图也变为FN个：
 
-![图示](/images/dl/chapter-08/ch08-12.png)
+![图示](../public/images/dl/chapter-08/ch08-12.png)
 
 若考虑偏置，则：
 
-![图示](/images/dl/chapter-08/ch08-13.png)
+![图示](../public/images/dl/chapter-08/ch08-13.png)
 
 ### API使用
 
@@ -216,19 +216,19 @@ plt.show()
 
 池化层缩小长、宽方向上的空间来进行降维，能够缩减模型的大小并提高计算速度。例如，对数据进行步幅为2的2×2的Max池化：
 
-![图示](/images/dl/chapter-08/ch08-14.png)
+![图示](../public/images/dl/chapter-08/ch08-14.png)
 
-![图示](/images/dl/chapter-08/ch08-15.png)
+![图示](../public/images/dl/chapter-08/ch08-15.png)
 
 除了Max池化（计算窗口内的最大值），还有Average池化（平均池化，计算窗口内的平均值）等。一般会将池化的大小窗口和步幅设置为相同的值，比如2×2的窗口大小，步幅会设置为2。池化同样也可以设置填充。
 
 和卷积层不同，池化层没有要学习的参数，并且池化运算按通道独立进行，经过池化运算后数据的通道数不会发生变化。
 
-![图示](/images/dl/chapter-08/ch08-16.png)
+![图示](../public/images/dl/chapter-08/ch08-16.png)
 
 池化的另一个特点是对微小偏差具有鲁棒性，数据发生微小偏差时，池化可能会返回相同的结果。例如，数据在宽度方向上偏离1个元素，返回的结果不变。
 
-![图示](/images/dl/chapter-08/ch08-17.png)
+![图示](../public/images/dl/chapter-08/ch08-17.png)
 
 API使用：
 
@@ -374,7 +374,7 @@ plt.show()
 
 AlexNet
 
-![图示](/images/dl/chapter-08/ch08-18.png)
+![图示](../public/images/dl/chapter-08/ch08-18.png)
 
 2012年由Alex Krizhevsky、Ilya Sutskever与 Geoffrey Hinton合作提出，是一个基于CNN构建的神经网络模型，主要架构包含8层（5个卷积层+3个全连接层），激活函数使用 ReLU，最后经全连接层输出结果，并且使用了Dropout。
 
@@ -382,7 +382,7 @@ AlexNet在当年的ImageNet图像分类挑战赛中大幅刷新性能纪录，�
 
 VGG
 
-![图示](/images/dl/chapter-08/ch08-19.png)
+![图示](../public/images/dl/chapter-08/ch08-19.png)
 
 2014年由牛津大学 Visual Geometry Group（视觉几何组）提出。VGG网络由多个卷积-池化层堆叠构成，将有权重的层（卷积层或全连接层）叠加至 16 或 19 层，也被称为VGG-16和VGG-19。
 
@@ -390,11 +390,11 @@ VGG结构简单，应用性强，因此得到了大量技术人员的青睐。
 
 GoogleNet
 
-![图示](/images/dl/chapter-08/ch08-20.png)
+![图示](../public/images/dl/chapter-08/ch08-20.png)
 
 2014年由Google团队提出的深度卷积神经网络架构。
 
-![图示](/images/dl/chapter-08/ch08-21.png)
+![图示](../public/images/dl/chapter-08/ch08-21.png)
 
 整体上看，GoogleNet有更加复杂的网络结构，不过它的底层依然和CNN相同。它的特点是，引入了“Inception结构”，使得网络不仅纵向上有深度，在横向上也有深度。
 
@@ -406,7 +406,7 @@ ResNet
 
 为了解决深度网络的梯度消失问题，ResNet以 VGG 为基础，引入了“快捷结构”。这样一来，网络学习的目标就由原始的输出hx变为了hx-x，这被称为“残差学习”；引入的这个恒等映射被称为“残差连接”（或者“跳跃连接”），这种网络结构也被称为“残差网络”（Residual Network，ResNet）。
 
-![图示](/images/dl/chapter-08/ch08-22.png)
+![图示](../public/images/dl/chapter-08/ch08-22.png)
 
 ResNet有效地解决了深度网络中的梯度消失和梯度爆炸问题，在加深层的同时，提高了网络性能。
 
@@ -414,7 +414,7 @@ ResNet有效地解决了深度网络中的梯度消失和梯度爆炸问题，�
 
 使用Fashion MNIST数据集：https://www.kaggle.com/datasets/zalando-research/fashionmnist。
 
-![图示](/images/dl/chapter-08/ch08-23.png)
+![图示](../public/images/dl/chapter-08/ch08-23.png)
 
 数据集中每个样本都是28×28的灰度图像，与来自10个类别的标签相关联。标签对应如下：
 
@@ -490,7 +490,7 @@ test_dataset = TensorDataset(X_test, y_test)
 
 搭建如下结构的模型：
 
-![图示](/images/dl/chapter-08/ch08-24.png)
+![图示](../public/images/dl/chapter-08/ch08-24.png)
 
 ```python
 # 搭建模型

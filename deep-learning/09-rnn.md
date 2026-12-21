@@ -56,7 +56,7 @@
 
 词向量是用于表示单词意义的向量，也可以看作词的特征向量。将词映射到向量的技术称为 词嵌入（Word Embedding）。
 
-![图示](/images/dl/chapter-09/ch09-01.png)
+![图示](../public/images/dl/chapter-09/ch09-01.png)
 
 还有一种使用向量表示单词意义的方式是独热向量，独热向量很容易构建，但它们通常不是一个好的选择。一个主要原因是独热向量不能准确表达不同词之间的相似度。比如使用余弦相似度xTyxy来表示两个词之间的相似程度，由于任意两个不同词的独热向量之间的余弦相似度为0，所以独热向量不能编码词之间的相似性。另一个原因是随着词汇量的增大，独热向量表示的向量大小也会增大，在词汇量较大的情况下会消耗大量的存储资源与计算资源。
 
@@ -169,7 +169,7 @@ print(f"{idx:>2}:{word:8}\t{word_vec.detach().numpy()}")
 ```
 
 
-![图示](/images/dl/chapter-09/ch09-02.png)
+![图示](../public/images/dl/chapter-09/ch09-02.png)
 
 ## 循环网络层
 
@@ -181,11 +181,11 @@ print(f"{idx:>2}:{word:8}\t{word_vec.detach().numpy()}")
 
 RNN层具有环路，通过环路数据可以在层内循环。向时序数据x0,x1…xt输入层中，相应的会输出h0,h1…ht。
 
-![图示](/images/dl/chapter-09/ch09-03.png)
+![图示](../public/images/dl/chapter-09/ch09-03.png)
 
 RNN层的循环的展开：
 
-![图示](/images/dl/chapter-09/ch09-04.png)
+![图示](../public/images/dl/chapter-09/ch09-04.png)
 
 由图可知，各个时刻的RNN层接收传给该层的输入xt和前一个时刻RNN层的输出ht-1，据此计算当前时刻RNN层的输出ht：
 
@@ -263,7 +263,7 @@ print(hn.shape)  # torch.Size([2, 3, 16])
 
 ### 数据预处理
 
-![图示](/images/dl/chapter-09/ch09-05.png)
+![图示](../public/images/dl/chapter-09/ch09-05.png)
 
 数据在.txt文件中，每行为一首诗。
 
@@ -368,7 +368,7 @@ sequences, word2idx, vocab = process_poems("data/poems.txt")
 
 构建训练模型的数据集，将一个序列作为输入，另一个序列作为目标。
 
-![图示](/images/dl/chapter-09/ch09-06.png)
+![图示](../public/images/dl/chapter-09/ch09-06.png)
 
 ```python
 # 自定义Dataset

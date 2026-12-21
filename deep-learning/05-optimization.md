@@ -60,7 +60,7 @@ SGD有以下问题：
 
 学习率选择：学习率过大导致震荡或不收敛，过小则收敛速度慢。
 
-![图示](/images/dl/chapter-05/ch05-01.png)
+![图示](../public/images/dl/chapter-05/ch05-01.png)
 
 ```python
 ### Momentum
@@ -83,9 +83,9 @@ W←W+v
 - η：学习率
 动量法有时能够减缓优化过程中的震荡，加快优化的速度。因为其会累计历史梯度，也可以有效避免鞍点问题。
 
-![图示](/images/dl/chapter-05/ch05-02.png)
+![图示](../public/images/dl/chapter-05/ch05-02.png)
 
-![图示](/images/dl/chapter-05/ch05-03.png)
+![图示](../public/images/dl/chapter-05/ch05-03.png)
 
 Momentum的代码实现如下：
 
@@ -116,19 +116,19 @@ class Momentum:
 
 每隔固定的训练周期（epoch），学习率按一定的比例下降，也称为“步长衰减”。例如，使学习率每隔20 epoch衰减为之前的0.7：
 
-![图示](/images/dl/chapter-05/ch05-04.png)
+![图示](../public/images/dl/chapter-05/ch05-04.png)
 
 ##### 指定间隔衰减
 
 在指定的epoch，让学习率按照一定的系数衰减。例如，使学习率在epoch达到[10,50,200]时衰减为之前的0.7：
 
-![图示](/images/dl/chapter-05/ch05-05.png)
+![图示](../public/images/dl/chapter-05/ch05-05.png)
 
 ##### 指数衰减
 
 学习率按照指数函数 fx= ax ,  a&lt;1 进行衰减。例如，使学习率以0.99为底数，epoch为指数衰减：
 
-![图示](/images/dl/chapter-05/ch05-06.png)
+![图示](../public/images/dl/chapter-05/ch05-06.png)
 
 ```python
 ### AdaGrad
@@ -145,7 +145,7 @@ W←W-η1h∇
 - 这里 ∇2 就表示了梯度的平方和，即 ∂L∂W ⊙ ∂L∂W ，这里的 ⊙ 表示对应矩阵元素的乘法。
 使用AdaGrad时，学习越深入，更新的幅度就越小。如果无止境地学习，更新量就会变为0，完全不再更新。
 
-![图示](/images/dl/chapter-05/ch05-07.png)
+![图示](../public/images/dl/chapter-05/ch05-07.png)
 
 AdaGrad的代码实现如下：
 
@@ -180,7 +180,7 @@ W←W-η1h∇
 
 - h：历史梯度平方和的指数移动加权平均
 - α：权重
-![图示](/images/dl/chapter-05/ch05-08.png)
+![图示](../public/images/dl/chapter-05/ch05-08.png)
 
 ```python
 ### Adam
@@ -205,7 +205,7 @@ W←W-ηvh
 - η：学习率
 - α1、α2：一次动量系数和二次动量系数
 - t：迭代次数，从1开始
-![图示](/images/dl/chapter-05/ch05-09.png)
+![图示](../public/images/dl/chapter-05/ch05-09.png)
 
 ## 参数初始化
 
@@ -310,7 +310,7 @@ Batch Normalization会先对数据进行标准化，再对数据进行缩放和�
 - β：偏置，可通过学习调整
 下图为Batch Normalization的计算图：
 
-![图示](/images/dl/chapter-05/ch05-10.png)
+![图示](../public/images/dl/chapter-05/ch05-10.png)
 
 ### 权值衰减
 
@@ -336,4 +336,4 @@ Dropout会有隐式集成的效果（每次迭代训练不同的子网络，测�
 
 Dropout在全连接层和卷积层均适用，尤其对大规模网络效果显著。Dropout通常放在激活函数之后，线性层（全连接层/卷积层）之前。
 
-![图示](/images/dl/chapter-05/ch05-11.png)
+![图示](../public/images/dl/chapter-05/ch05-11.png)

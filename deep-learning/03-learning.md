@@ -107,7 +107,7 @@ L=1ni=1nyi-yi
 ```
 
 
-![图示](/images/dl/chapter-03/ch03-01.png)
+![图示](../public/images/dl/chapter-03/ch03-01.png)
 
 L1 Loss对异常值鲁棒，但在0点处不可导。
 
@@ -123,7 +123,7 @@ L=1ni=1nyi-yi2
 ```
 
 
-![图示](/images/dl/chapter-03/ch03-02.png)
+![图示](../public/images/dl/chapter-03/ch03-02.png)
 
 L2 Loss对异常值敏感，遇到异常值时易发生梯度爆炸。
 
@@ -136,7 +136,7 @@ L2 Loss对异常值敏感，遇到异常值时易发生梯度爆炸。
 
 Smooth L1=12yi-yi2,yi-yi&lt;1yi-yi-12,yi-yi≥1
 
-![图示](/images/dl/chapter-03/ch03-03.png)
+![图示](../public/images/dl/chapter-03/ch03-03.png)
 
 当误差较小时（yi-yi&lt;1）使用L2 Loss，使得损失函数平滑可导。当误差较大时（yi-yi≥1）使用L1 Loss降低异常值的影响。
 
@@ -154,7 +154,7 @@ f'(x)=df(x)dx=limh→0fx+h-f(x)h
 
 这个定义中表达出了导数的本质。当x发生一个微小的变化h（或者Δx）时，函数值f(x)也会发生变化；当h趋近于0时，此时f(x)的“变化率”就是x这一点的导数值。
 
-![图示](/images/dl/chapter-03/ch03-04.png)
+![图示](../public/images/dl/chapter-03/ch03-04.png)
 
 利用这个定义，我们可以直接以数值计算的方式，利用微小的差分来求函数某点处的导数值，这种方法称为 数值微分。
 
@@ -176,7 +176,7 @@ def numerial_diff(f, x):
 
 fx,y=x2+xy+y2
 
-![图示](/images/dl/chapter-03/ch03-05.png)
+![图示](../public/images/dl/chapter-03/ch03-05.png)
 
 可将其中一个元素x看作参数，此时f可看作关于另一元素y的函数。
 
@@ -209,7 +209,7 @@ fa'y=a+2y
 
 例如：fx,y=x2+xy+y2在(1,1)处的梯度为3,3。
 
-![图示](/images/dl/chapter-03/ch03-06.png)
+![图示](../public/images/dl/chapter-03/ch03-06.png)
 
 在函数的极小值、极大值和鞍点处，梯度为0。
 
@@ -285,7 +285,7 @@ print(dW)
 
 梯度下降法（Gradient Descent）是一种用于最小化目标函数的迭代优化算法。核心是沿着目标函数（如损失函数）的负梯度方向逐步调整参数，从而逼近函数的最小值。梯度方向指示了函数增长最快的方向，因此负梯度方向是函数下降最快的方向。
 
-![图示](/images/dl/chapter-03/ch03-07.png)
+![图示](../public/images/dl/chapter-03/ch03-07.png)
 
 具体来说，我们初始找到函数f(x1,x2)的一个点(x1,x2)，按下式进行更新：
 

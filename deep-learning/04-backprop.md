@@ -8,7 +8,7 @@
 
 计算图将计算过程用图表示出来。这里说的图是数据结构中的图，通过多个节点和边表示（连接节点的直线称为边）。
 
-![图示](/images/dl/chapter-04/ch04-01.png)
+![图示](../public/images/dl/chapter-04/ch04-01.png)
 
 如上就是 100×2+150×3=650 的计算图表示。
 
@@ -18,19 +18,19 @@
 
 如果增加更多的计算环节，比如再乘以一个“零售加价系数”，计算图如下所示。
 
-![图示](/images/dl/chapter-04/ch04-02.png)
+![图示](../public/images/dl/chapter-04/ch04-02.png)
 
 如果我们进一步考虑，当衣服的价格上涨（输入变化）时，会多大程度上影响最后要支付的金额（输出结果）？
 
 将输入的衣服价格记为x，输出的支付金额记为L，这其实就是要求导数值 ∂L∂x 。在计算图上，我们可以利用反向（从右到左）的传递来方便地计算导数。这个过程，就可以叫做 反向传播（backward）。
 
-![图示](/images/dl/chapter-04/ch04-03.png)
+![图示](../public/images/dl/chapter-04/ch04-03.png)
 
 ## 链式法则
 
 反向传播将局部导数向反方向传递，传递的原理基于链式法则。反向传播时将信号乘以节点的局部导数然后传递给下一个节点。
 
-![图示](/images/dl/chapter-04/ch04-04.png)
+![图示](../public/images/dl/chapter-04/ch04-04.png)
 
 对于复合函数 z=x+y2，令 u=x+y，则
 
@@ -38,7 +38,7 @@
 
 现用计算图表示：
 
-![图示](/images/dl/chapter-04/ch04-05.png)
+![图示](../public/images/dl/chapter-04/ch04-05.png)
 
 ## 反向传播
 
@@ -48,13 +48,13 @@
 
 对于z=x+y，∂z∂x=1，∂z∂y=1。因此加法的反向传播会将上游传来的值原样向下游传递。
 
-![图示](/images/dl/chapter-04/ch04-06.png)
+![图示](../public/images/dl/chapter-04/ch04-06.png)
 
 ### 乘法节点的反向传播
 
 对于z=xy，∂z∂x=y，∂z∂y=x。因此乘法的反向传播会将上游传来的值乘以输入的翻转向下游传递。
 
-![图示](/images/dl/chapter-04/ch04-07.png)
+![图示](../public/images/dl/chapter-04/ch04-07.png)
 
 ## 激活层的反向传播和实现
 
@@ -75,7 +75,7 @@ f'x=0,x≤01,x&gt;0
 
 分为 x≤0 和 x&gt;0 两种情况分别讨论，反向传播的计算图如下：
 
-![图示](/images/dl/chapter-04/ch04-08.png)
+![图示](../public/images/dl/chapter-04/ch04-08.png)
 
 ReLU层可以在代码中实现为一个类 Relu：
 
@@ -117,11 +117,11 @@ f'x=-11+e-x2·e-x·-1=e-x1+e-x2
 
 利用计算图的反向传播，也可以得到相同的结果：
 
-![图示](/images/dl/chapter-04/ch04-09.png)
+![图示](../public/images/dl/chapter-04/ch04-09.png)
 
 简化得：
 
-![图示](/images/dl/chapter-04/ch04-10.png)
+![图示](../public/images/dl/chapter-04/ch04-10.png)
 
 Sigmoid层可以在代码中实现为一个类 Sigmoid：
 
@@ -162,7 +162,7 @@ Y=XW+B
 
 用计算图的反向传播计算如下：
 
-![图示](/images/dl/chapter-04/ch04-11.png)
+![图示](../public/images/dl/chapter-04/ch04-11.png)
 
 这里令 E=∂L∂Y，需要注意矩阵的形状要满足矩阵乘法的要求。
 
@@ -219,11 +219,11 @@ yk=exki=1nexi,  k=1~n
 
 导数的计算会比较复杂，可以用计算图表示如下：
 
-![图示](/images/dl/chapter-04/ch04-12.png)
+![图示](../public/images/dl/chapter-04/ch04-12.png)
 
 简化得：
 
-![图示](/images/dl/chapter-04/ch04-13.png)
+![图示](../public/images/dl/chapter-04/ch04-13.png)
 
 在代码中可以实现为一个类 SoftmaxWithLoss：
 
