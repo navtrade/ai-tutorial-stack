@@ -7,8 +7,8 @@ const base = process.env.VITEPRESS_BASE || '/'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   base,
-  title: "My Awesome Project",
-  description: "A VitePress Site",
+  title: "AI 教程栈",
+  description: "大模型系列课程笔记",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -30,7 +30,14 @@ export default defineConfig({
         {
           text: '深度学习教程',
           items: [
-            { text: '概述与神经网络基础', link: '/deep-learning/01-overview' }
+            { text: '概述与神经网络基础', link: '/deep-learning/01-overview' },
+            { text: '神经网络的学习', link: '/deep-learning/03-learning' },
+            { text: '反向传播算法', link: '/deep-learning/04-backprop' },
+            { text: '学习的技巧', link: '/deep-learning/05-optimization' },
+            { text: 'PyTorch 简介', link: '/deep-learning/06-pytorch-intro' },
+            { text: '用 PyTorch 进行深度学习', link: '/deep-learning/07-pytorch-practice' },
+            { text: '卷积神经网络', link: '/deep-learning/08-cnn' },
+            { text: '循环神经网络', link: '/deep-learning/09-rnn' }
           ]
         }
       ],

@@ -23,5 +23,5 @@ features:
     link: /deep-learning/01-overview
     linkText: 开始阅读
   - title: 持续更新
-    details: 后续章节会按同样的结构整理进对应目录，并自动出现在侧边栏。
+    details: 深度学习已整理完 9 章，配图按章归档，侧边栏可直接跳转。
 ---
