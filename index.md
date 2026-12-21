@@ -26,4 +26,8 @@ features:
     details: 自然语言处理导论、文本表示、Transformer 与预训练模型；深度学习涵盖 CNN、RNN 与 PyTorch 实践。
     link: /nlp/01-introduction
     linkText: 查看教程
+  - title: 数据分析
+    details: 数据分析概述、Numpy 科学计算、Pandas 数据处理与清洗、Matplotlib/Seaborn 可视化，以及房地产市场洞察项目实战。
+    link: /data-analysis/01-overview
+    linkText: 开始阅读
 ---

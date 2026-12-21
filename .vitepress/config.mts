@@ -18,6 +18,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '数学基础', link: '/math/01-calculus' },
+      { text: '数据分析', link: '/data-analysis/01-overview' },
       { text: '机器学习', link: '/ml/01-overview' },
       { text: '深度学习', link: '/deep-learning/01-overview' },
       { text: 'NLP', link: '/nlp/01-introduction' },
@@ -46,6 +47,18 @@ export default defineConfig({
             { text: '感知机', link: '/ml/06-perceptron' },
             { text: '其他监督学习算法', link: '/ml/07-other-supervised' },
             { text: '无监督学习', link: '/ml/08-unsupervised' }
+          ]
+        }
+      ],
+      '/data-analysis/': [
+        {
+          text: '数据分析教程',
+          items: [
+            { text: '数据分析概述与环境搭建', link: '/data-analysis/01-overview' },
+            { text: 'Numpy 科学计算', link: '/data-analysis/02-numpy' },
+            { text: 'Pandas 数据分析', link: '/data-analysis/03-pandas' },
+            { text: '数据可视化', link: '/data-analysis/04-visualization' },
+            { text: '项目实战：房地产市场洞察', link: '/data-analysis/05-project' }
           ]
         }
       ],
