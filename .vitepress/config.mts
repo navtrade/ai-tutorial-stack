@@ -9,15 +9,46 @@ export default defineConfig({
   base,
   title: "AI 教程栈",
   description: "大模型系列课程笔记",
+  // 启用 LaTeX 公式渲染（数学基础、机器学习教程含大量公式）
+  markdown: {
+    math: true
+  },
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: '首页', link: '/' },
-      { text: 'NLP 教程', link: '/nlp/01-introduction' },
-      { text: '深度学习教程', link: '/deep-learning/01-overview' }
+      { text: '数学基础', link: '/math/01-calculus' },
+      { text: '机器学习', link: '/ml/01-overview' },
+      { text: '深度学习', link: '/deep-learning/01-overview' },
+      { text: 'NLP', link: '/nlp/01-introduction' },
     ],
 
     sidebar: {
+      '/math/': [
+        {
+          text: '数学基础',
+          items: [
+            { text: '高等数学', link: '/math/01-calculus' },
+            { text: '线性代数', link: '/math/02-linear-algebra' },
+            { text: '概率论', link: '/math/03-probability' }
+          ]
+        }
+      ],
+      '/ml/': [
+        {
+          text: '机器学习',
+          items: [
+            { text: '机器学习概述', link: '/ml/01-overview' },
+            { text: '机器学习基本理论', link: '/ml/02-fundamentals' },
+            { text: 'KNN 算法', link: '/ml/03-knn' },
+            { text: '线性回归', link: '/ml/04-linear-regression' },
+            { text: '逻辑回归', link: '/ml/05-logistic-regression' },
+            { text: '感知机', link: '/ml/06-perceptron' },
+            { text: '其他监督学习算法', link: '/ml/07-other-supervised' },
+            { text: '无监督学习', link: '/ml/08-unsupervised' }
+          ]
+        }
+      ],
       '/nlp/': [
         {
           text: 'NLP 教程',

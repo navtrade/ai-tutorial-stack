@@ -3,25 +3,27 @@ layout: home
 
 hero:
   name: "AI 教程栈"
-  text: "从 NLP 到深度学习"
+  text: "从数学基础到深度学习"
   tagline: 大模型系列课程笔记，边学边查
   actions:
     - theme: brand
-      text: NLP 教程
-      link: /nlp/01-introduction
+      text: 数学基础
+      link: /math/01-calculus
     - theme: alt
-      text: 深度学习教程
-      link: /deep-learning/01-overview
+      text: 机器学习
+      link: /ml/01-overview
 
 features:
-  - title: NLP 导论与环境准备
-    details: 自然语言处理的定义、五类常见任务、技术演进路线，以及 conda 环境搭建。
+  - title: 数学基础
+    details: 高等数学、线性代数、概率论，覆盖导数与梯度、矩阵与张量、概率分布与贝叶斯定理。
+    link: /math/01-calculus
+    linkText: 开始阅读
+  - title: 机器学习
+    details: 从机器学习概述、基本理论到 KNN、线性回归、逻辑回归、感知机等经典算法与实战案例。
+    link: /ml/01-overview
+    linkText: 开始阅读
+  - title: NLP 与深度学习
+    details: 自然语言处理导论、文本表示、Transformer 与预训练模型；深度学习涵盖 CNN、RNN 与 PyTorch 实践。
     link: /nlp/01-introduction
-    linkText: 开始阅读
-  - title: 深度学习概述与神经网络基础
-    details: 从感知机到激活函数，再到三层神经网络的前向传播与手写数字识别。
-    link: /deep-learning/01-overview
-    linkText: 开始阅读
-  - title: 持续更新
-    details: NLP 与深度学习教程均已整理完整，配图按章归档，侧边栏可直接跳转。
+    linkText: 查看教程
 ---
