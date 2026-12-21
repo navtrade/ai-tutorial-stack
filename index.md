@@ -23,5 +23,5 @@ features:
     link: /deep-learning/01-overview
     linkText: 开始阅读
   - title: 持续更新
-    details: 深度学习已整理完 9 章，配图按章归档，侧边栏可直接跳转。
+    details: NLP 与深度学习教程均已整理完整，配图按章归档，侧边栏可直接跳转。
 ---

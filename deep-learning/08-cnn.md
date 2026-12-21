@@ -109,25 +109,15 @@ torch.nn.Conv2d(in_channels, out_channels, kernel_size, stride, padding)
 ```
 
 
-```python
-# in_channels:输入通道数
-```
+`# in_channels:输入通道数`
 
-```python
-# out_channels:输出通道数
-```
+`# out_channels:输出通道数`
 
-```python
-# kernel_size:卷积核大小
-```
+`# kernel_size:卷积核大小`
 
-```python
-# stride:步幅
-```
+`# stride:步幅`
 
-```python
-# padding:填充幅度
-```
+`# padding:填充幅度`
 
 例：
 
@@ -138,9 +128,7 @@ import matplotlib.pyplot as plt
 ```
 
 
-```python
-# 读取图片
-```
+`# 读取图片`
 
 ```python
 img = plt.imread("data/duck.jpg")
@@ -151,9 +139,7 @@ img = plt.imread("data/duck.jpg")
 print("图片数据形状：", img.shape)
 ```
 
-```python
-# 将图片数据转换为张量并改变形状
-```
+`# 将图片数据转换为张量并改变形状`
 
 ```python
 input = torch.tensor(img).permute(2, 0, 1).float()
@@ -164,18 +150,14 @@ input = torch.tensor(img).permute(2, 0, 1).float()
 print("输入特征图形状：", input.shape)
 ```
 
-```python
-# 初始化卷积核
-```
+`# 初始化卷积核`
 
 ```python
 conv = torch.nn.Conv2d(in_channels=3, out_channels=3, kernel_size=9, stride=3, padding=0, bias=False)
 ```
 
 
-```python
-# 对输入特征图进行卷积操作
-```
+`# 对输入特征图进行卷积操作`
 
 ```python
 output = conv(input)
@@ -186,9 +168,7 @@ output = conv(input)
 print("输出特征图形状：", output.shape)
 ```
 
-```python
-# 将输出特征图转换为图片
-```
+`# 将输出特征图转换为图片`
 
 ```python
 output = torch.clamp(output.int(), 0, 255)  # 限制输出在0到255之间
@@ -232,18 +212,14 @@ plt.show()
 
 API使用：
 
-```python
-# 最大池化
-```
+`# 最大池化`
 
 ```python
 torch.nn.MaxPool2d(kernel_size, stride, padding)
 ```
 
 
-```python
-# 平均池化
-```
+`# 平均池化`
 
 ```python
 torch.nn.AvgPool2d(kernel_size, stride, padding)
@@ -259,9 +235,7 @@ import matplotlib.pyplot as plt
 ```
 
 
-```python
-# 读取图片
-```
+`# 读取图片`
 
 ```python
 img = plt.imread("data/duck.jpg")
@@ -272,9 +246,7 @@ img = plt.imread("data/duck.jpg")
 print("图片数据形状：", img.shape)
 ```
 
-```python
-# 将图片数据转换为张量并改变形状
-```
+`# 将图片数据转换为张量并改变形状`
 
 ```python
 input = torch.tensor(img).permute(2, 0, 1).float()
@@ -285,18 +257,14 @@ input = torch.tensor(img).permute(2, 0, 1).float()
 print("输入特征图形状：", input.shape)
 ```
 
-```python
-# 初始化卷积核
-```
+`# 初始化卷积核`
 
 ```python
 conv = torch.nn.Conv2d(in_channels=3, out_channels=3, kernel_size=9, stride=3, padding=0, bias=False)
 ```
 
 
-```python
-# 对输入特征图进行卷积操作
-```
+`# 对输入特征图进行卷积操作`
 
 ```python
 output1 = conv(input)
@@ -307,18 +275,14 @@ output1 = conv(input)
 print("卷积后输出特征图形状：", output1.shape)
 ```
 
-```python
-# 初始化池化层
-```
+`# 初始化池化层`
 
 ```python
 pool = torch.nn.MaxPool2d(kernel_size=6, stride=6, padding=1)
 ```
 
 
-```python
-# 进行池化操作
-```
+`# 进行池化操作`
 
 ```python
 output2 = pool(output1)
@@ -329,9 +293,7 @@ output2 = pool(output1)
 print("池化后输出特征图形状：", output2.shape)
 ```
 
-```python
-# 将输出特征图转换为图片
-```
+`# 将输出特征图转换为图片`
 
 ```python
 output1 = torch.clamp(output1.int(), 0, 255)  # 限制输出在0到255之间
@@ -445,9 +407,7 @@ from torch.utils.data import TensorDataset, DataLoader
 ```
 
 
-```python
-# 读取数据
-```
+`# 读取数据`
 
 ```python
 fashion_mnist_train = pd.read_csv("data/fashion-mnist_train.csv")
@@ -456,9 +416,7 @@ fashion_mnist_test = pd.read_csv("data/fashion-mnist_test.csv")
 ```
 
 
-```python
-# 将数据转换为张量，原数据形状为n×1×784，转换为n×1×28×28的张量
-```
+`# 将数据转换为张量，原数据形状为n×1×784，转换为n×1×28×28的张量`
 
 ```python
 X_train = torch.tensor(fashion_mnist_train.iloc[:, 1:].values, dtype=torch.float32).reshape(-1, 1, 28, 28)
@@ -475,9 +433,7 @@ plt.show()
 ```
 
 
-```python
-# 构建数据集
-```
+`# 构建数据集`
 
 ```python
 train_dataset = TensorDataset(X_train, y_train)
@@ -492,9 +448,7 @@ test_dataset = TensorDataset(X_test, y_test)
 
 ![图示](../public/images/dl/chapter-08/ch08-24.png)
 
-```python
-# 搭建模型
-```
+`# 搭建模型`
 
 ```python
 model = nn.Sequential(
@@ -532,9 +486,7 @@ nn.Linear(84, 10),
 
 给模型一个输入，测试各层输出值形状是否符合预期：
 
-```python
-# 查看各层输出数据的形状
-```
+`# 查看各层输出数据的形状`
 
 ```python
 X = torch.rand(size=(1, 1, 28, 28), dtype=torch.float32)
@@ -551,9 +503,7 @@ print(f"{layer.__class__.__name__:<12}output shape: {X.shape}")
 
 先初始化线性层和卷积层的权重参数。使用交叉熵损失函数和SGD优化方法。每个epoch中在训练集上训练模型，并在验证集上验证模型的准确率。
 
-```python
-# 模型训练
-```
+`# 模型训练`
 
 ```python
 def train(model, train_dataset, test_dataset, lr, epoch_num, batch_size, device):
@@ -562,9 +512,7 @@ def init_weights(layer):
 ```
 
 
-```python
-# 对线性层和卷积层使用Xavier均匀分布初始化参数
-```
+`# 对线性层和卷积层使用Xavier均匀分布初始化参数`
 
 ```python
 if type(layer) == nn.Linear or type(layer) == nn.Conv2d:
@@ -590,9 +538,7 @@ for epoch in range(epoch_num):
 ```
 
 
-```python
-# 训练过程
-```
+`# 训练过程`
 
 model.train()  # 将模型设置为训练模式
 
@@ -607,9 +553,7 @@ for batch_count, (X, y) in enumerate(train_loader):
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 X, y = X.to(device), y.to(device)
 
@@ -618,9 +562,7 @@ output = model(X)
 ```
 
 
-```python
-# 反向传播
-```
+`# 反向传播`
 
 ```python
 loss_value = loss(output, y)
@@ -633,23 +575,17 @@ loss_value.backward()
 
 optimizer.step()
 
-```python
-# 累加损失
-```
+`# 累加损失`
 
 loss_accumulate += loss_value.item()
 
-```python
-# 累加正确输出的数量
-```
+`# 累加正确输出的数量`
 
 _, pred = output.max(1)
 
 train_correct_accumulate += pred.eq(y).sum()
 
-```python
-# 打印进度条
-```
+`# 打印进度条`
 
 ```python
 print(f"\repoch:{epoch:0>2}[{'='*(int((batch_count+1) / len(train_loader) * 50)):<50}]", end="")
@@ -664,9 +600,7 @@ this_loss = loss_accumulate / len(train_loader)  # 计算平均损失
 this_train_correct = train_correct_accumulate / len(train_dataset)  # 计算训练准确率
 ```
 
-```python
-# 验证过程
-```
+`# 验证过程`
 
 model.eval()  # 将模型设置为评估模式
 
@@ -684,9 +618,7 @@ for X, y in test_loader:
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 X, y = X.to(device), y.to(device)
 
@@ -695,9 +627,7 @@ output = model(X)
 ```
 
 
-```python
-# 累加正确输出的数量
-```
+`# 累加正确输出的数量`
 
 _, pred = output.max(1)
 
@@ -707,9 +637,7 @@ test_correct_accumulate += pred.eq(y).sum()
 this_test_correct = test_correct_accumulate / len(test_dataset)  # 计算验证准确率
 ```
 
-```python
-# 打印损失，训练准确率，验证准确率
-```
+`# 打印损失，训练准确率，验证准确率`
 
 ```python
 print(f" loss:{this_loss:.6f}, train_acc:{this_train_correct:.6f}, test_acc:{this_test_correct:.6f}")

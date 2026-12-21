@@ -74,13 +74,9 @@ torch.nn.Embedding(num_embeddings, embedding_dim)
 ```
 
 
-```python
-# num_embeddings:词的数量
-```
+`# num_embeddings:词的数量`
 
-```python
-# embedding_dim:词向量的维度
-```
+`# embedding_dim:词向量的维度`
 
 例：
 
@@ -95,9 +91,7 @@ import jieba
 ```
 
 
-```python
-# 设置随机种子
-```
+`# 设置随机种子`
 
 ```python
 torch.manual_seed(42)
@@ -108,17 +102,13 @@ torch.manual_seed(42)
 text = "自然语言是由文字构成的，而语言的含义是由单词构成的。即单词是含义的最小单位。因此为了让计算机理解自然语言，首先要让它理解单词含义。"
 ```
 
-```python
-# 自定义停用词和标点符号
-```
+`# 自定义停用词和标点符号`
 
 ```python
 stopwords = {"的", "是", "而", "由", "，", "。", "、"}
 ```
 
-```python
-# 分词，过滤停用词和标点，去重，构建词表
-```
+`# 分词，过滤停用词和标点，去重，构建词表`
 
 ```python
 words = [word for word in jieba.lcut(text) if word not in stopwords]
@@ -129,9 +119,7 @@ words = [word for word in jieba.lcut(text) if word not in stopwords]
 vocab = list(set(words))  # 词表
 ```
 
-```python
-# 构建词到索引的映射
-```
+`# 构建词到索引的映射`
 
 ```python
 word2idx = dict()
@@ -142,18 +130,14 @@ for idx, word in enumerate(vocab):
 
 word2idx[word] = idx
 
-```python
-# 初始化嵌入层
-```
+`# 初始化嵌入层`
 
 ```python
 embed = nn.Embedding(num_embeddings=len(word2idx), embedding_dim=5)
 ```
 
 
-```python
-# 打印词向量
-```
+`# 打印词向量`
 
 ```python
 for idx, word in enumerate(vocab):
@@ -205,37 +189,23 @@ rnn = torch.nn.RNN(input_size, hidden_size, num_layers)
 ```
 
 
-```python
-# input_size:输入数据的特征数量
-```
+`# input_size:输入数据的特征数量`
 
-```python
-# hidden_size:隐藏状态的特征数量
-```
+`# hidden_size:隐藏状态的特征数量`
 
-```python
-# num_layers:隐藏层的层数，如果设置多个层，前一个隐藏层的输出作为下一个隐藏层的输入
-```
+`# num_layers:隐藏层的层数，如果设置多个层，前一个隐藏层的输出作为下一个隐藏层的输入`
 
 调用时需要传入2个参数：
 
 output, hn = rnn(input, hx)
 
-```python
-# input:输入数据[seq_len序列长度, batch_size批量大小, input_size]
-```
+`# input:输入数据[seq_len序列长度, batch_size批量大小, input_size]`
 
-```python
-# hx:初始隐状态[num_layers, batch_size, hidden_size]
-```
+`# hx:初始隐状态[num_layers, batch_size, hidden_size]`
 
-```python
-# output:输出数据[seq_len, batch_size, hidden_size]
-```
+`# output:输出数据[seq_len, batch_size, hidden_size]`
 
-```python
-# hn:隐状态[num_layers, batch_size, hidden_size]
-```
+`# hn:隐状态[num_layers, batch_size, hidden_size]`
 
 例：
 
@@ -280,9 +250,7 @@ from torch.utils.data import Dataset, DataLoader
 ```
 
 
-```python
-# 数据预处理
-```
+`# 数据预处理`
 
 ```python
 def process_poems(file_path):
@@ -304,47 +272,35 @@ for line in f:
 ```
 
 
-```python
-# 逐行处理
-```
+`# 逐行处理`
 
 ```python
 line = re.sub(r"[，。、？！：]", "", line).strip()  # 去掉标点符号与两侧空白
 ```
 
-```python
-# 按字分割并去重
-```
+`# 按字分割并去重`
 
 char_set.update(list(line))
 
-```python
-# 按字保存诗
-```
+`# 按字保存诗`
 
 poems.append(list(line))
 
-```python
-# 构建词表
-```
+`# 构建词表`
 
 ```python
 vocab = list(char_set) + ["<UNK>"]
 ```
 
 
-```python
-# 创建词到索引的映射
-```
+`# 创建词到索引的映射`
 
 ```python
 word2idx = {word: idx for idx, word in enumerate(vocab)}
 ```
 
 
-```python
-# 将诗转换为索引序列
-```
+`# 将诗转换为索引序列`
 
 ```python
 sequences = []
@@ -370,9 +326,7 @@ sequences, word2idx, vocab = process_poems("data/poems.txt")
 
 ![图示](../public/images/dl/chapter-09/ch09-06.png)
 
-```python
-# 自定义Dataset
-```
+`# 自定义Dataset`
 
 ```python
 class PoetryDataset(Dataset):
@@ -412,9 +366,7 @@ dataset = PoetryDataset(sequences, 24)
 
 词嵌入层→RNN→全连接层。
 
-```python
-# 搭建模型
-```
+`# 搭建模型`
 
 ```python
 class PoetryRNN(nn.Module):
@@ -455,9 +407,7 @@ model = PoetryRNN(len(vocab), 256, 512, 2).to(device)
 
 使用交叉熵损失函数，Adam优化方法。
 
-```python
-# 模型训练
-```
+`# 模型训练`
 
 ```python
 def train(model, dataset, lr, epoch_num, batch_size, device):
@@ -493,17 +443,13 @@ for batch_count, (x, y) in enumerate(dataloader):
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 x, y = x.to(device), y.to(device)
 
 output, _ = model(x)
 
-```python
-# 反向传播
-```
+`# 反向传播`
 
 ```python
 loss_value = loss(output.transpose(1, 2), y)
@@ -516,9 +462,7 @@ loss_value.backward()
 
 optimizer.step()
 
-```python
-# 累加损失
-```
+`# 累加损失`
 
 loss_accumulate += loss_value.item()
 
@@ -535,9 +479,7 @@ train(model=model, dataset=dataset, lr=1e-3, epoch_num=20, batch_size=32, device
 
 输入一个起始词让模型开始生成。
 
-```python
-# 生成
-```
+`# 生成`
 
 ```python
 def generate_poem(model, word2idx, vocab, start_token, line_num=4, line_length=7):
@@ -558,9 +500,7 @@ current_line_length = line_length  # 当前句的剩余长度
 start_token = word2idx.get(start_token, word2idx["&lt;UNK&gt;"])  # 起始token
 ```
 
-```python
-# 如果起始token在词典中，添加到结果中
-```
+`# 如果起始token在词典中，添加到结果中`
 
 ```python
 if start_token != word2idx["<UNK>"]:

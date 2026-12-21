@@ -147,9 +147,7 @@ import numpy as np
 ```
 
 
-```python
-# 创建标量张量
-```
+`# 创建标量张量`
 
 ```python
 tensor1 = torch.tensor(10)
@@ -158,9 +156,7 @@ print(tensor1)
 ```
 
 
-```python
-# 使用列表创建张量
-```
+`# 使用列表创建张量`
 
 ```python
 tensor2 = torch.tensor([1, 2, 3])
@@ -169,9 +165,7 @@ print(tensor2)
 ```
 
 
-```python
-# 使用numpy创建张量
-```
+`# 使用numpy创建张量`
 
 ```python
 tensor3 = torch.tensor(np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]]))
@@ -187,9 +181,7 @@ import torch
 ```
 
 
-```python
-# 创建指定形状的张量，默认类型为float32
-```
+`# 创建指定形状的张量，默认类型为float32`
 
 ```python
 tensor1 = torch.Tensor(3, 2, 4)
@@ -200,9 +192,7 @@ print(tensor1.dtype)
 ```
 
 
-```python
-# 也可以用来创建指定内容的张量
-```
+`# 也可以用来创建指定内容的张量`
 
 ```python
 tensor2 = torch.Tensor([[1, 2, 3, 4], [5, 6, 7, 8]])
@@ -222,9 +212,7 @@ import torch
 ```
 
 
-```python
-# 创建int32类型的张量
-```
+`# 创建int32类型的张量`
 
 ```python
 tensor1 = torch.IntTensor(2, 3)
@@ -237,9 +225,7 @@ print(tensor2)
 ```
 
 
-```python
-# 元素类型不匹配则会进行类型转换
-```
+`# 元素类型不匹配则会进行类型转换`
 
 ```python
 tensor1 = torch.IntTensor([1.1, 2.2, 3.6])
@@ -252,9 +238,7 @@ print(tensor2)
 ```
 
 
-```python
-# 创建int64类型的张量
-```
+`# 创建int64类型的张量`
 
 ```python
 tensor1 = torch.LongTensor([1, 2, 3])
@@ -267,9 +251,7 @@ print(tensor2, tensor1.dtype)
 ```
 
 
-```python
-# 创建int16类型的张量
-```
+`# 创建int16类型的张量`
 
 ```python
 tensor1 = torch.ShortTensor(2, 2)
@@ -282,9 +264,7 @@ print(tensor2, tensor1.dtype)
 ```
 
 
-```python
-# 创建float32类型的张量
-```
+`# 创建float32类型的张量`
 
 ```python
 tensor1 = torch.FloatTensor([9, 8, 7])
@@ -297,9 +277,7 @@ print(tensor2, tensor1.dtype)
 ```
 
 
-```python
-# 创建float64类型的张量
-```
+`# 创建float64类型的张量`
 
 ```python
 tensor1 = torch.DoubleTensor(2, 3, 1)
@@ -321,9 +299,7 @@ import torch
 ```
 
 
-```python
-# torch.arange(start, end, step) 在区间[start,end)中创建步长为step的张量
-```
+`# torch.arange(start, end, step) 在区间[start,end)中创建步长为step的张量`
 
 ```python
 tensor1 = torch.arange(10, 30, 2)
@@ -332,9 +308,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.arange(end) 创建区间为[0,end)，步长为1的张量
-```
+`# torch.arange(end) 创建区间为[0,end)，步长为1的张量`
 
 ```python
 tensor2 = torch.arange(6)
@@ -350,9 +324,7 @@ import torch
 ```
 
 
-```python
-# torch.linspace(start, end, steps) 在区间按元素数量创建张量
-```
+`# torch.linspace(start, end, steps) 在区间按元素数量创建张量`
 
 ```python
 tensor1 = torch.linspace(10, 30, 5)
@@ -368,9 +340,7 @@ import torch
 ```
 
 
-```python
-# torch.logspace(start, end, steps, base) 在区间[start,end]之间生成steps个数，并以base为底，区间内的数为指数创建张量
-```
+`# torch.logspace(start, end, steps, base) 在区间[start,end]之间生成steps个数，并以base为底，区间内的数为指数创建张量`
 
 ```python
 tensor1 = torch.logspace(1, 3, 3, 2)
@@ -394,9 +364,7 @@ import torch
 ```
 
 
-```python
-# torch.zeros(size) 创建指定形状的全0张量
-```
+`# torch.zeros(size) 创建指定形状的全0张量`
 
 ```python
 tensor1 = torch.zeros(2, 3)
@@ -405,9 +373,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.ones_like(input) 创建与给定张量形状相同的全1张量
-```
+`# torch.ones_like(input) 创建与给定张量形状相同的全1张量`
 
 ```python
 tensor2 = torch.ones_like(tensor1)
@@ -416,9 +382,7 @@ print(tensor2)
 ```
 
 
-```python
-# torch.full(size,fill_value) 创建指定形状的按指定值填充的张量
-```
+`# torch.full(size,fill_value) 创建指定形状的按指定值填充的张量`
 
 ```python
 tensor1 = torch.full((2, 3), 6)
@@ -427,9 +391,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.empty_like(input) 创建与给定张量形状相同的未初始化的张量
-```
+`# torch.empty_like(input) 创建与给定张量形状相同的未初始化的张量`
 
 ```python
 tensor2 = torch.empty_like(tensor3)
@@ -444,9 +406,7 @@ import torch
 ```
 
 
-```python
-# torch.eye(n) 创建n*n的单位矩阵
-```
+`# torch.eye(n) 创建n*n的单位矩阵`
 
 ```python
 tensor1 = torch.eye(3)
@@ -455,9 +415,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.eye(n, m) 按指定的行和列创建
-```
+`# torch.eye(n, m) 按指定的行和列创建`
 
 ```python
 tensor2 = torch.eye(3, 4)
@@ -480,9 +438,7 @@ import torch
 ```
 
 
-```python
-# torch.rand(size) 创建在[0,1)上均匀分布的，指定形状的张量
-```
+`# torch.rand(size) 创建在[0,1)上均匀分布的，指定形状的张量`
 
 ```python
 tensor1 = torch.rand(2, 3)
@@ -491,9 +447,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.rand_like(input) 创建在[0,1)上均匀分布的，与给定张量形状相同的张量
-```
+`# torch.rand_like(input) 创建在[0,1)上均匀分布的，与给定张量形状相同的张量`
 
 ```python
 tensor2 = torch.randint_like(tensor1, 1, 10)
@@ -502,9 +456,7 @@ print(tensor2)
 ```
 
 
-```python
-# torch.randn(size) 创建标准正态分布的，指定形状的张量
-```
+`# torch.randn(size) 创建标准正态分布的，指定形状的张量`
 
 ```python
 tensor1 = torch.randn(4, 2)
@@ -513,9 +465,7 @@ print(tensor1)
 ```
 
 
-```python
-# torch.normal(mean,std,size) 创建自定义正态分布的，指定形状的张量。mean为均值，std为标准差
-```
+`# torch.normal(mean,std,size) 创建自定义正态分布的，指定形状的张量。mean为均值，std为标准差`
 
 ```python
 tensor2 = torch.normal(5, 1, tensor1.shape)
@@ -530,9 +480,7 @@ import torch
 ```
 
 
-```python
-# torch.randperm(n) 生成从0到n-1的随机排列
-```
+`# torch.randperm(n) 生成从0到n-1的随机排列`
 
 ```python
 tensor1 = torch.randperm(10)
@@ -548,18 +496,14 @@ import torch
 ```
 
 
-```python
-# 查看随机数种子
-```
+`# 查看随机数种子`
 
 ```python
 print(torch.random.initial_seed())
 ```
 
 
-```python
-# 设置随机数种子
-```
+`# 设置随机数种子`
 
 ```python
 torch.manual_seed(42)
@@ -583,9 +527,7 @@ print(tensor1, tensor1.dtype)
 ```
 
 
-```python
-# 使用type方法修改张量的类型
-```
+`# 使用type方法修改张量的类型`
 
 ```python
 tensor1 = tensor1.type(torch.float32)
@@ -605,9 +547,7 @@ print(tensor1, tensor1.dtype)
 ```
 
 
-```python
-# 使用double方法修改张量的类型
-```
+`# 使用double方法修改张量的类型`
 
 ```python
 tensor1 = tensor1.double()
@@ -616,9 +556,7 @@ print(tensor1)
 ```
 
 
-```python
-# 使用long方法修改张量的类型
-```
+`# 使用long方法修改张量的类型`
 
 ```python
 tensor1 = tensor1.long()
@@ -636,9 +574,7 @@ import torch
 ```
 
 
-```python
-# 使用numpy()方法将Tensor转换为ndarray，共享内存
-```
+`# 使用numpy()方法将Tensor转换为ndarray，共享内存`
 
 ```python
 tensor1 = torch.rand(3, 2)
@@ -666,9 +602,7 @@ print()
 ```
 
 
-```python
-# 使用copy()方法避免共享内存
-```
+`# 使用copy()方法避免共享内存`
 
 ```python
 numpy_array = tensor1.numpy().copy()
@@ -693,9 +627,7 @@ import numpy as np
 ```
 
 
-```python
-# 使用from_numpy()方法将ndarray转换为Tensor，共享内存
-```
+`# 使用from_numpy()方法将ndarray转换为Tensor，共享内存`
 
 ```python
 numpy_array = np.random.randn(3)
@@ -721,9 +653,7 @@ print()
 ```
 
 
-```python
-# 使用copy()方法避免共享内存
-```
+`# 使用copy()方法避免共享内存`
 
 ```python
 tensor1 = torch.from_numpy(numpy_array.copy())
@@ -748,9 +678,7 @@ import numpy as np
 ```
 
 
-```python
-# 使用torch.tensor()将ndarray转换为Tensor
-```
+`# 使用torch.tensor()将ndarray转换为Tensor`
 
 ```python
 numpy_array = np.random.randn(3)
@@ -811,9 +739,7 @@ print()
 ```
 
 
-```python
-# add()，不修改原数据
-```
+`# add()，不修改原数据`
 
 ```python
 print(tensor1.add(10))
@@ -824,9 +750,7 @@ print()
 ```
 
 
-```python
-# add_()，修改原数据
-```
+`# add_()，修改原数据`
 
 ```python
 print(tensor1.add_(10))
@@ -972,9 +896,7 @@ import torch
 ```
 
 
-```python
-# 2维矩阵的矩阵乘法
-```
+`# 2维矩阵的矩阵乘法`
 
 ```python
 tensor1 = torch.tensor([[1, 2, 3], [4, 5, 6]])
@@ -995,9 +917,7 @@ print()
 ```
 
 
-```python
-# 3维张量的矩阵乘法
-```
+`# 3维张量的矩阵乘法`
 
 ```python
 tensor1 = torch.tensor([[[1, 2, 3], [4, 5, 6]], [[6, 5, 4], [3, 2, 1]]])
@@ -1084,9 +1004,7 @@ print()
 ```
 
 
-```python
-# sum() 求和
-```
+`# sum() 求和`
 
 ```python
 print("求和")
@@ -1108,9 +1026,7 @@ print()
 ```
 
 
-```python
-# mean() 求均值)
-```
+`# mean() 求均值)`
 
 ```python
 print("求均值")
@@ -1132,9 +1048,7 @@ print()
 ```
 
 
-```python
-# max() 求最大值
-```
+`# max() 求最大值`
 
 ```python
 print("求最大值")
@@ -1156,9 +1070,7 @@ print()
 ```
 
 
-```python
-# argmin() 求最小值索引
-```
+`# argmin() 求最小值索引`
 
 ```python
 print("求最小值索引")
@@ -1171,9 +1083,7 @@ print()
 ```
 
 
-```python
-# std() 求标准差
-```
+`# std() 求标准差`
 
 ```python
 print("求标准差")
@@ -1186,9 +1096,7 @@ print()
 ```
 
 
-```python
-# unique() 去重
-```
+`# unique() 去重`
 
 ```python
 print("去重")
@@ -1201,9 +1109,7 @@ print()
 ```
 
 
-```python
-# sort() 排序
-```
+`# sort() 排序`
 
 ```python
 print("排序")
@@ -1229,9 +1135,7 @@ print()
 ```
 
 
-```python
-# 取 第0维第0
-```
+`# 取 第0维第0`
 
 ```python
 print(tensor1[0])
@@ -1240,9 +1144,7 @@ print()
 ```
 
 
-```python
-# 取 第0维所有，第1维第1
-```
+`# 取 第0维所有，第1维第1`
 
 ```python
 print(tensor1[:, 1])
@@ -1251,9 +1153,7 @@ print()
 ```
 
 
-```python
-# 取 第0维所有，第1维第1，第2维第3
-```
+`# 取 第0维所有，第1维第1，第2维第3`
 
 ```python
 print(tensor1[2, 1, 3])
@@ -1273,9 +1173,7 @@ print()
 ```
 
 
-```python
-# 取 第0维第1到最后
-```
+`# 取 第0维第1到最后`
 
 ```python
 print(tensor1[1:])
@@ -1284,9 +1182,7 @@ print()
 ```
 
 
-```python
-# 取 第0维最后，第1维1到3(包含3),第2维0到2(包含2)
-```
+`# 取 第0维最后，第1维1到3(包含3),第2维0到2(包含2)`
 
 ```python
 print(tensor1[-1:, 1:4, 0:3])
@@ -1308,9 +1204,7 @@ print()
 ```
 
 
-```python
-# 取 第0维第0，第1维第1 和 第0维第1，第1维第2
-```
+`# 取 第0维第0，第1维第1 和 第0维第1，第1维第2`
 
 ```python
 print(tensor1[[0, 1], [1, 2]])
@@ -1319,9 +1213,7 @@ print()
 ```
 
 
-```python
-# 取 第0维第0，第1维第1、2 和 第0维第1，第1维第1、2
-```
+`# 取 第0维第0，第1维第1、2 和 第0维第1，第1维第1、2`
 
 ```python
 print(tensor1[[[0], [1]], [1, 2]])
@@ -1341,9 +1233,7 @@ print()
 ```
 
 
-```python
-# 取 第2维第0大于5的，返回(dim0,dim1)形状的索引
-```
+`# 取 第2维第0大于5的，返回(dim0,dim1)形状的索引`
 
 ```python
 print(tensor1[:, :, 0] > 5)
@@ -1354,9 +1244,7 @@ print()
 ```
 
 
-```python
-# 取 第1维第1大于5的，返回(dim0,dim2)形状的索引
-```
+`# 取 第1维第1大于5的，返回(dim0,dim2)形状的索引`
 
 ```python
 mask = tensor1[:, 1, :] > 5
@@ -1385,9 +1273,7 @@ print()
 ```
 
 
-```python
-# 取 第1维第1，第2维第2大于5的，返回(dim0)形状的索引
-```
+`# 取 第1维第1，第2维第2大于5的，返回(dim0)形状的索引`
 
 ```python
 print(tensor1[:, 1, 2] > 5)
@@ -1492,27 +1378,21 @@ print(tensor1)
 ```
 
 
-```python
-# 在0维上增加一个维度
-```
+`# 在0维上增加一个维度`
 
 ```python
 print(tensor1.unsqueeze(dim=0))
 ```
 
 
-```python
-# 在1维上增加一个维度
-```
+`# 在1维上增加一个维度`
 
 ```python
 print(tensor1.unsqueeze(dim=1))
 ```
 
 
-```python
-# 在-1维上增加一个维度
-```
+`# 在-1维上增加一个维度`
 
 ```python
 print(tensor1.unsqueeze(dim=-1))
@@ -1589,36 +1469,28 @@ import torch
 ```
 
 
-```python
-# 输入x
-```
+`# 输入x`
 
 ```python
 x = torch.tensor(10.0)
 ```
 
 
-```python
-# 目标值y
-```
+`# 目标值y`
 
 ```python
 y = torch.tensor(3.0)
 ```
 
 
-```python
-# 初始化权重w
-```
+`# 初始化权重w`
 
 ```python
 w = torch.rand(1, 1, requires_grad=True)
 ```
 
 
-```python
-# 初始化偏置b
-```
+`# 初始化偏置b`
 
 ```python
 b = torch.rand(1, 1, requires_grad=True)
@@ -1627,9 +1499,7 @@ z = w * x + b
 ```
 
 
-```python
-# 设置损失函数
-```
+`# 设置损失函数`
 
 ```python
 loss = torch.nn.MSELoss()
@@ -1638,15 +1508,11 @@ loss_value = loss(z, y)
 ```
 
 
-```python
-# 反向传播
-```
+`# 反向传播`
 
 loss_value.backward()
 
-```python
-# 打印w,b的梯度
-```
+`# 打印w,b的梯度`
 
 ```python
 print("w的梯度:\n", w.grad)
@@ -1694,9 +1560,7 @@ y = x * x
 ```
 
 
-```python
-# 分离y来返回一个新变量u
-```
+`# 分离y来返回一个新变量u`
 
 ```python
 u = y.detach()
@@ -1705,22 +1569,22 @@ z = u * x
 ```
 
 
-```python
-# 梯度不会向后流经u到x
-```
+`# 梯度不会向后流经u到x`
 
 z.sum().backward()
 
-```python
-# 反向传播函数计算z=u*x关于x的偏导数时将u作为常数处理，而不是z=x*x*x关于x的偏导数
-```
+`# 反向传播函数计算z=u*x关于x的偏导数时将u作为常数处理，而不是z=x*x*x关于x的偏导数`
 
 ```python
 x.grad == u
 
-# tensor([[True, True],
+```python
+`# tensor([[True, True],`
+```
 
-#         [True, True]])
+```python
+`#         [True, True]])`
+```
 ```
 
 
@@ -1745,9 +1609,7 @@ from torch import nn, optim  # 模型、损失函数和优化器
 
 from torch.utils.data import TensorDataset, DataLoader  # 数据集和数据加载器
 
-```python
-# 构建数据集
-```
+`# 构建数据集`
 
 ```python
 X = torch.randn(100, 1)  # 输入
@@ -1782,17 +1644,13 @@ dataset, batch_size=10, shuffle=True
 
 )  # 构造数据加载器对象，batch_size为每次训练的样本数，shuffle为是否打乱数据
 
-```python
-# 构造模型
-```
+`# 构造模型`
 
 ```python
 model = nn.Linear(in_features=1, out_features=1)  # 线性回归模型，1个输入，1个输出
 ```
 
-```python
-# 损失函数和优化器
-```
+`# 损失函数和优化器`
 
 ```python
 loss = nn.MSELoss()  # 均方误差损失函数
@@ -1802,9 +1660,7 @@ loss = nn.MSELoss()  # 均方误差损失函数
 optimizer = optim.SGD(model.parameters(), lr=1e-3)  # 随机梯度下降，学习率0.001
 ```
 
-```python
-# 模型训练
-```
+`# 模型训练`
 
 ```python
 loss_list = []
@@ -1819,9 +1675,7 @@ for x_train, y_train in dataloader:
 ```
 
 
-```python
-# 每次训练一个batch大小的数据
-```
+`# 每次训练一个batch大小的数据`
 
 ```python
 y_pred = model(x_train)  # 模型预测

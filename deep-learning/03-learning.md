@@ -444,7 +444,9 @@ import numpy as np
 import matplotlib.pyplot as plt
 from two_layer_net import TwoLayerNet
 
-# 读入数据
+```python
+`# 读入数据`
+```
 x_train, x_test, t_train, t_test = get_data ()
 
 network = TwoLayerNet(input_size=784, hidden_size=50, output_size=10)
@@ -482,7 +484,9 @@ for i in range(iters_num):
         test_acc_list.append(test_acc)
         print("train acc, test acc | " + str(train_acc) + ", " + str(test_acc))
 
-# 绘制图形
+```python
+`# 绘制图形`
+```
 markers = {'train': 'o', 'test': 's'}
 x = np.arange(len(train_acc_list))
 plt.plot(x, train_acc_list, label='train acc')

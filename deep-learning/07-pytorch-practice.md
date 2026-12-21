@@ -237,9 +237,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# 全部参数初始化为0
-```
+`# 全部参数初始化为0`
 
 ```python
 nn.init.zeros_(linear.weight)
@@ -248,9 +246,7 @@ print(linear.weight)
 ```
 
 
-```python
-# 全部参数初始化为1
-```
+`# 全部参数初始化为1`
 
 ```python
 nn.init.ones_(linear.weight)
@@ -259,9 +255,7 @@ print(linear.weight)
 ```
 
 
-```python
-# 全部参数初始化为一个常数
-```
+`# 全部参数初始化为一个常数`
 
 ```python
 nn.init.constant_(linear.weight, 10)
@@ -283,9 +277,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# 参数初始化为单位矩阵
-```
+`# 参数初始化为单位矩阵`
 
 ```python
 nn.init.eye_(linear.weight)
@@ -305,9 +297,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# 参数初始化为按指定均值与标准差正态分布
-```
+`# 参数初始化为按指定均值与标准差正态分布`
 
 ```python
 nn.init.normal_(linear.weight, mean=0.0, std=1.0)
@@ -327,9 +317,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# 参数初始化为在区间内均匀分布
-```
+`# 参数初始化为在区间内均匀分布`
 
 ```python
 nn.init.uniform_(linear.weight, a=0, b=10)
@@ -355,9 +343,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# Xavier正态分布初始化
-```
+`# Xavier正态分布初始化`
 
 ```python
 nn.init.xavier_normal_(linear.weight)
@@ -366,9 +352,7 @@ print(linear.weight)
 ```
 
 
-```python
-# Xavier均匀分布初始化
-```
+`# Xavier均匀分布初始化`
 
 ```python
 nn.init.xavier_uniform_(linear.weight)
@@ -394,9 +378,7 @@ linear = nn.Linear(5, 2)
 ```
 
 
-```python
-# Kaiming正态分布初始化
-```
+`# Kaiming正态分布初始化`
 
 ```python
 nn.init.kaiming_normal_(linear.weight)
@@ -405,9 +387,7 @@ print(linear.weight)
 ```
 
 
-```python
-# Kaiming均匀分布初始化
-```
+`# Kaiming均匀分布初始化`
 
 ```python
 nn.init.kaiming_uniform_(linear.weight)
@@ -470,9 +450,7 @@ class Model(nn.Module):
 ```
 
 
-```python
-# 初始化
-```
+`# 初始化`
 
 ```python
 def __init__(self):
@@ -497,9 +475,7 @@ nn.init.kaiming_normal_(self.linear2.weight)  # 初始化权重参数
 self.out = nn.Linear(4, 2)  # 输出层，4个输入，2个输出，默认使用He均匀分布初始化
 ```
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 ```python
 def forward(self, x):
@@ -548,9 +524,7 @@ print()
 ```
 
 
-```python
-# 使用named_parameters()查看各层参数
-```
+`# 使用named_parameters()查看各层参数`
 
 ```python
 print("模型参数：")
@@ -565,9 +539,7 @@ print()
 ```
 
 
-```python
-# 使用state_dict()查看各层参数
-```
+`# 使用state_dict()查看各层参数`
 
 ```python
 print("模型参数：\n", model.state_dict())
@@ -582,9 +554,7 @@ from torchsummary import summary
 ```
 
 
-```python
-# input_size:特征数，batch_size:样本数
-```
+`# input_size:特征数，batch_size:样本数`
 
 summary(model, input_size=(3,), batch_size=10, device="cpu")
 
@@ -596,9 +566,7 @@ summary(model, input_size=(3,), batch_size=10, device="cpu")
 
 可以通过torch.nn.Sequential来构建模型，将各层按顺序传入。
 
-```python
-# 构建模型
-```
+`# 构建模型`
 
 ```python
 model = nn.Sequential(
@@ -619,18 +587,14 @@ nn.Softmax(dim=1),
 
 )
 
-```python
-# 初始化参数
-```
+`# 初始化参数`
 
 ```python
 def init_weights(m):
 ```
 
 
-```python
-# 对Linear层进行初始化
-```
+`# 对Linear层进行初始化`
 
 ```python
 if type(m) == nn.Linear:
@@ -680,18 +644,14 @@ import torch.nn as nn
 ```
 
 
-```python
-# 真实值
-```
+`# 真实值`
 
 ```python
 target = torch.tensor([[1], [0], [0]], dtype=torch.float32)
 ```
 
 
-```python
-# 预测值
-```
+`# 预测值`
 
 ```python
 input = torch.randn((3, 1))
@@ -700,9 +660,7 @@ prediction = torch.sigmoid(input)
 ```
 
 
-```python
-# 实例化损失函数
-```
+`# 实例化损失函数`
 
 ```python
 loss = nn.BCELoss()
@@ -736,9 +694,7 @@ import torch.nn as nn
 ```
 
 
-```python
-# 真实值为标签
-```
+`# 真实值为标签`
 
 ```python
 target = torch.tensor([1, 0, 3, 2, 5, 4])  # 真实值
@@ -757,9 +713,7 @@ print(loss(input, target))
 ```
 
 
-```python
-# 真实值为概率
-```
+`# 真实值为概率`
 
 ```python
 target = torch.randn(6, 8).softmax(dim=1)  # 真实值
@@ -836,33 +790,25 @@ class Model(nn.Module):
 ```
 
 
-```python
-# 初始化
-```
+`# 初始化`
 
 ```python
 def __init__(self):
 ```
 
 
-```python
-# 调用父类初始化
-```
+`# 调用父类初始化`
 
 super(Model, self).__init__()
 
-```python
-# 全连接层
-```
+`# 全连接层`
 
 ```python
 self.linear1 = nn.Linear(5, 3)
 ```
 
 
-```python
-# 初始化权重
-```
+`# 初始化权重`
 
 ```python
 self.linear1.weight.data = torch.tensor(
@@ -897,18 +843,14 @@ self.linear1.weight.data = torch.tensor(
 
 ).T
 
-```python
-# 初始化偏置
-```
+`# 初始化偏置`
 
 ```python
 self.linear1.bias.data = torch.tensor([1.0, 2.0, 3.0])
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 ```python
 def forward(self, x):
@@ -919,81 +861,61 @@ return x
 ```
 
 
-```python
-# 实例化模型
-```
+`# 实例化模型`
 
 ```python
 model = Model()
 ```
 
 
-```python
-# 输入值
-```
+`# 输入值`
 
 ```python
 X = torch.tensor([[1, 2, 3, 4, 5], [6, 7, 8, 9, 10]], dtype=torch.float)
 ```
 
 
-```python
-# 目标值
-```
+`# 目标值`
 
 ```python
 target = torch.tensor([[0, 0, 0], [0, 0, 0]], dtype=torch.float)
 ```
 
 
-```python
-# 计算出输出值
-```
+`# 计算出输出值`
 
 ```python
 output = model(X)
 ```
 
 
-```python
-# 损失函数
-```
+`# 损失函数`
 
 ```python
 loss = nn.MSELoss()
 ```
 
 
-```python
-# 反向传播
-```
+`# 反向传播`
 
 loss(output, target).backward()
 
-```python
-# 优化器
-```
+`# 优化器`
 
 ```python
 optimizer = optim.SGD(model.parameters(), lr=1)
 ```
 
 
-```python
-# 更新参数
-```
+`# 更新参数`
 
 optimizer.step()
 
-```python
-# 清空梯度
-```
+`# 清空梯度`
 
 optimizer.zero_grad()
 
-```python
-# 打印参数
-```
+`# 打印参数`
 
 ```python
 for i in model.state_dict():
@@ -1064,9 +986,7 @@ return X_arr
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1083,9 +1003,7 @@ lr = 1e-2  # 学习率
 n_iters = 500  # 迭代次数
 ```
 
-```python
-# 普通梯度下降
-```
+`# 普通梯度下降`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1096,9 +1014,7 @@ plt.plot(X_arr1[:, 0], X_arr1[:, 1], "r")
 ```
 
 
-```python
-# 动量法
-```
+`# 动量法`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1109,9 +1025,7 @@ plt.plot(X_arr2[:, 0], X_arr2[:, 1], "b")
 ```
 
 
-```python
-# 绘制等高线图
-```
+`# 绘制等高线图`
 
 ```python
 x1_grid, x2_grid = np.meshgrid(np.linspace(-7, 7, 100), np.linspace(-2, 2, 100))
@@ -1148,9 +1062,7 @@ import matplotlib.pyplot as plt
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1253,9 +1165,7 @@ import matplotlib.pyplot as plt
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1357,9 +1267,7 @@ import matplotlib.pyplot as plt
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1528,9 +1436,7 @@ return X_arr
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1547,9 +1453,7 @@ lr = 0.9  # 学习率
 n_iters = 500  # 迭代次数
 ```
 
-```python
-# 普通梯度下降
-```
+`# 普通梯度下降`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1558,7 +1462,9 @@ X_arr1 = gradient_descent(X_clone, torch.optim.SGD([X_clone], lr=lr), n_iters=n_
 
 plt.plot(X_arr1[:, 0], X_arr1[:, 1], "r")
 
-# AdaGrad
+```python
+`# AdaGrad`
+```
 
 X_clone = X.clone().detach().requires_grad_(True)
 
@@ -1568,9 +1474,7 @@ plt.plot(X_arr2[:, 0], X_arr2[:, 1], "b")
 ```
 
 
-```python
-# AdaGrad手动实现
-```
+`# AdaGrad手动实现`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1581,9 +1485,7 @@ plt.plot(X_arr1[:, 0], X_arr1[:, 1], c="orange", linestyle="--", linewidth=3)
 ```
 
 
-```python
-# 绘制等高线图
-```
+`# 绘制等高线图`
 
 ```python
 x1_grid, x2_grid = np.meshgrid(np.linspace(-7, 7, 100), np.linspace(-2, 2, 100))
@@ -1687,9 +1589,7 @@ return X_arr
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1706,9 +1606,7 @@ lr = 1e-1  # 学习率
 n_iters = 1000  # 迭代次数
 ```
 
-```python
-# 普通梯度下降
-```
+`# 普通梯度下降`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1717,7 +1615,9 @@ X_arr1 = gradient_descent(X_clone, torch.optim.SGD([X_clone], lr=lr), n_iters=n_
 
 plt.plot(X_arr1[:, 0], X_arr1[:, 1], "r")
 
-# RMSProp
+```python
+`# RMSProp`
+```
 
 X_clone = X.clone().detach().requires_grad_(True)
 
@@ -1727,9 +1627,7 @@ plt.plot(X_arr2[:, 0], X_arr2[:, 1], "b")
 ```
 
 
-```python
-# RMSProp手动实现
-```
+`# RMSProp手动实现`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1740,9 +1638,7 @@ plt.plot(X_arr1[:, 0], X_arr1[:, 1], c="orange", linestyle="--", linewidth=3)
 ```
 
 
-```python
-# 绘制等高线图
-```
+`# 绘制等高线图`
 
 ```python
 x1_grid, x2_grid = np.meshgrid(np.linspace(-7, 7, 100), np.linspace(-2, 2, 100))
@@ -1871,9 +1767,7 @@ return X_arr
 ```
 
 
-```python
-# 从(-7, 2)出发
-```
+`# 从(-7, 2)出发`
 
 ```python
 X = torch.tensor([-7, 2], dtype=torch.float32, requires_grad=True)
@@ -1890,9 +1784,7 @@ lr = 1e-1  # 学习率
 n_iters = 1000  # 迭代次数
 ```
 
-```python
-# 普通梯度下降
-```
+`# 普通梯度下降`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1901,7 +1793,9 @@ X_arr1 = gradient_descent(X_clone, torch.optim.SGD([X_clone], lr=lr), n_iters=n_
 
 plt.plot(X_arr1[:, 0], X_arr1[:, 1], "r")
 
-# Adam
+```python
+`# Adam`
+```
 
 X_clone = X.clone().detach().requires_grad_(True)
 
@@ -1911,9 +1805,7 @@ plt.plot(X_arr2[:, 0], X_arr2[:, 1], "b")
 ```
 
 
-```python
-# Adam手动实现
-```
+`# Adam手动实现`
 
 ```python
 X_clone = X.clone().detach().requires_grad_(True)
@@ -1924,9 +1816,7 @@ plt.plot(X_arr1[:, 0], X_arr1[:, 1], c="orange", linestyle="--", linewidth=3, al
 ```
 
 
-```python
-# 绘制等高线图
-```
+`# 绘制等高线图`
 
 ```python
 x1_grid, x2_grid = np.meshgrid(np.linspace(-7, 7, 100), np.linspace(-2, 2, 100))
@@ -1987,24 +1877,18 @@ def create_dataset():
 
 """构造数据集"""
 
-```python
-# 读取数据
-```
+`# 读取数据`
 
 ```python
 data = pd.read_csv("data/house_prices.csv")
 ```
 
 
-```python
-# 去除无关特征
-```
+`# 去除无关特征`
 
 data.drop(["Id"], axis=1, inplace=True)
 
-```python
-# 划分特征和目标
-```
+`# 划分特征和目标`
 
 ```python
 X = data.drop("SalePrice", axis=1)
@@ -2013,37 +1897,27 @@ y = data["SalePrice"]
 ```
 
 
-```python
-# 筛选出数值型特征
-```
+`# 筛选出数值型特征`
 
 ```python
 numerical_features = X.select_dtypes(exclude="object").columns
 ```
 
 
-```python
-# 筛选出类别型特征
-```
+`# 筛选出类别型特征`
 
 ```python
 categorical_features = X.select_dtypes(include="object").columns
 ```
 
 
-```python
-# 划分训练集和测试集
-```
+`# 划分训练集和测试集`
 
 x_train, x_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-```python
-# 特征预处理
-```
+`# 特征预处理`
 
-```python
-#   数值型特征先用平均值填充缺失值，再进行标准化
-```
+`#   数值型特征先用平均值填充缺失值，再进行标准化`
 
 ```python
 numerical_transformer = Pipeline(
@@ -2060,9 +1934,7 @@ steps=[
 
 )
 
-```python
-#   类别型特征先将缺失值替换为字符串"NaN"，再进行独热编码
-```
+`#   类别型特征先将缺失值替换为字符串"NaN"，再进行独热编码`
 
 ```python
 categorical_transformer = Pipeline(
@@ -2079,9 +1951,7 @@ steps=[
 
 )
 
-```python
-#   组合特征预处理器
-```
+`#   组合特征预处理器`
 
 ```python
 preprocessor = ColumnTransformer(
@@ -2098,9 +1968,7 @@ transformers=[
 
 )
 
-```python
-#   进行特征预处理
-```
+`#   进行特征预处理`
 
 ```python
 x_train = pd.DataFrame(preprocessor.fit_transform(x_train).toarray(), columns=preprocessor.get_feature_names_out())
@@ -2109,9 +1977,7 @@ x_test = pd.DataFrame(preprocessor.transform(x_test).toarray(), columns=preproce
 ```
 
 
-```python
-# 构建数据集
-```
+`# 构建数据集`
 
 ```python
 train_dataset = TensorDataset(torch.tensor(x_train.values).float(), torch.tensor(y_train.values).float())
@@ -2120,9 +1986,7 @@ test_dataset = TensorDataset(torch.tensor(x_test.values).float(), torch.tensor(y
 ```
 
 
-```python
-# 返回训练集，测试集，特征数量
-```
+`# 返回训练集，测试集，特征数量`
 
 ```python
 return train_dataset, test_dataset, x_train.shape[1]
@@ -2133,9 +1997,7 @@ train_dataset, test_dataset, feature_num = create_dataset()
 
 ### 搭建模型
 
-```python
-# 搭建模型
-```
+`# 搭建模型`
 
 ```python
 model = nn.Sequential(
@@ -2163,9 +2025,7 @@ Loss=1ni=1nlogy-logy2
 ```
 
 
-```python
-# 损失函数
-```
+`# 损失函数`
 
 ```python
 def log_rmse(pred, target):
@@ -2187,9 +2047,7 @@ return torch.sqrt(mse(torch.log(pred), torch.log(target)))
 
 ### 模型训练
 
-```python
-# 模型训练
-```
+`# 模型训练`
 
 ```python
 def train(model, train_dataset, test_dataset, lr, epoch_num, batch_size, device):
@@ -2198,9 +2056,7 @@ def init_weight(layer):
 ```
 
 
-```python
-# 对线性层的权重进行初始化
-```
+`# 对线性层的权重进行初始化`
 
 ```python
 if type(layer) == nn.Linear:
@@ -2232,9 +2088,7 @@ for epoch in range(epoch_num):
 ```
 
 
-```python
-# 训练过程
-```
+`# 训练过程`
 
 model.train()  # 将模型设置为训练模式
 
@@ -2245,18 +2099,14 @@ train_loss_accumulate = 0
 ```
 
 
-```python
-# 训练模型
-```
+`# 训练模型`
 
 ```python
 for batch_count, (X, y) in enumerate(train_loader):
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 X, y = X.to(device), y.to(device)
 
@@ -2265,9 +2115,7 @@ output = model(X)
 ```
 
 
-```python
-# 反向传播
-```
+`# 反向传播`
 
 ```python
 loss_value = log_rmse(output, y)
@@ -2280,15 +2128,11 @@ loss_value.backward()
 
 optimizer.step()
 
-```python
-# 累加损失
-```
+`# 累加损失`
 
 train_loss_accumulate += loss_value.item()
 
-```python
-# 打印进度条
-```
+`# 打印进度条`
 
 ```python
 print(f"\repoch:{epoch:0>3}[{'='*(int((batch_count+1) / len(train_loader)* 50 )):<50}]", end="")
@@ -2301,9 +2145,7 @@ this_train_loss = train_loss_accumulate / len(train_loader)  # 计算平均损�
 
 train_loss_list.append(this_train_loss)  # 记录训练损失
 
-```python
-# 验证过程
-```
+`# 验证过程`
 
 model.eval()  # 将模型设置为评估模式
 
@@ -2321,9 +2163,7 @@ for X, y in test_loader:
 ```
 
 
-```python
-# 前向传播
-```
+`# 前向传播`
 
 X, y = X.to(device), y.to(device)
 
@@ -2332,9 +2172,7 @@ output = model(X)
 ```
 
 
-```python
-# 累加损失
-```
+`# 累加损失`
 
 test_loss_accumulate += loss_value.item()
 
@@ -2344,9 +2182,7 @@ this_test_loss = test_loss_accumulate / len(test_loader)  # 计算平均损失
 
 test_loss_list.append(this_test_loss)  # 记录验证损失
 
-```python
-# 打印训练损失，验证损失
-```
+`# 打印训练损失，验证损失`
 
 ```python
 print(f" train_loss:{this_train_loss:.6f}, test_loss:{this_test_loss:.6f}")

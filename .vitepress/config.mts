@@ -22,7 +22,14 @@ export default defineConfig({
         {
           text: 'NLP 教程',
           items: [
-            { text: '导论与环境准备', link: '/nlp/01-introduction' }
+            { text: '导论与环境准备', link: '/nlp/01-introduction' },
+            { text: '文本表示', link: '/nlp/03-text-representation' },
+            { text: '传统序列模型', link: '/nlp/04-traditional-sequence-models' },
+            { text: 'Seq2Seq 模型', link: '/nlp/05-seq2seq' },
+            { text: 'Attention 机制', link: '/nlp/06-attention' },
+            { text: 'Transformer 模型', link: '/nlp/07-transformer' },
+            { text: '预训练模型', link: '/nlp/08-pretrained-models' },
+            { text: '附录', link: '/nlp/09-appendix' }
           ]
         }
       ],
