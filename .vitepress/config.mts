@@ -19,6 +19,11 @@ export default defineConfig({
   ignoreDeadLinks: 'localhostLinks',
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
+    // 每页底部显示编辑链接，点击跳转到 GitHub 上对应 Markdown 源码
+    editLink: {
+      pattern: 'https://github.com/navtrade/ai-tutorial-stack/edit/main/:path',
+      text: '在 GitHub 上编辑此页'
+    },
     nav: [
       { text: '首页', link: '/' },
       { text: '数学基础', link: '/math/01-calculus' },
