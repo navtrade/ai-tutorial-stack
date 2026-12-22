@@ -1,4 +1,4 @@
-> 尚硅谷 LangChain 1.x 课件 · <a href="./pdfs/01-overview.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
+> LangChain 1.x 课件 · <a href="./pdfs/01-overview.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
 >
 > 本文由课件 PDF 自动提取整理；截图、图表与完整排版请以原始 PDF 为准。
 
@@ -6,9 +6,7 @@
 
 # 第01章：LangChain 1.2 概述
 
-讲师：尚硅谷-宋红康
-
-官网：尚硅谷
+讲师：宋红康
 
 ## 1、为什么需要LangChain？
 
@@ -351,7 +349,7 @@ venv 不支持原生安装， 基于已有解释器 ✅可以 ❌不可以 简�
 
 对于LangChain这样的纯Python环境，可以用uv，也可以用conda。本套课程选择使用conda。
 
-安装conda环境，见 《02资料\\尚硅谷-conda使用指南.md》
+安装conda环境，见 《02资料\\conda使用指南.md》
 
 普通 Python 项目：可以用 uv，速度快，体验好。
 

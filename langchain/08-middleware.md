@@ -1,4 +1,4 @@
-> 尚硅谷 LangChain 1.x 课件 · <a href="./pdfs/08-middleware.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
+> LangChain 1.x 课件 · <a href="./pdfs/08-middleware.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
 >
 > 本文由课件 PDF 自动提取整理；截图、图表与完整排版请以原始 PDF 为准。
 
@@ -6,9 +6,7 @@
 
 # 第08章：中间件(Middleware)
 
-讲师：尚硅谷-宋红康
-
-官网：尚硅谷
+讲师：宋红康
 
 ## 1、中间件概述
 
@@ -846,7 +844,7 @@ return \[ &#123; "text": m.group(0), # 提取出具体匹配到的 11 位数字�
 
 8 9 10 11
 
-text = "尚硅谷的电话是13812345678，康师傅的电话是13987654321。"
+text = "示例公司的电话是13812345678，康师傅的电话是13987654321。"
 
 result = detect\_phone\_number(text) print(result) 1 2 3
 

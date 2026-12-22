@@ -31,7 +31,7 @@ features:
     link: /data-analysis/01-overview
     linkText: 开始阅读
   - title: LangChain
-    details: 尚硅谷 LangChain 1.x 系列课件，涵盖模型调用、LangSmith、提示词模板、工具、结构化输出、智能体、中间件、记忆与 RAG。
+    details: LangChain 1.x 系列课件，涵盖模型调用、LangSmith、提示词模板、工具、结构化输出、智能体、中间件、记忆与 RAG。
     link: /langchain/
     linkText: 查看课件
   - title: LangGraph

@@ -1,4 +1,4 @@
-> 尚硅谷 LangChain 1.x 课件 · <a href="./pdfs/02-model-creation.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
+> LangChain 1.x 课件 · <a href="./pdfs/02-model-creation.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
 >
 > 本文由课件 PDF 自动提取整理；截图、图表与完整排版请以原始 PDF 为准。
 
@@ -6,9 +6,7 @@
 
 # 第02章：模型的创建与调用
 
-讲师：尚硅谷-宋红康
-
-官网：尚硅谷
+讲师：宋红康
 
 本章对应的官网文档出处：
 

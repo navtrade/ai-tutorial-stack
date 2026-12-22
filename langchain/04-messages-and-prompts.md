@@ -1,4 +1,4 @@
-> 尚硅谷 LangChain 1.x 课件 · <a href="./pdfs/04-messages-and-prompts.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
+> LangChain 1.x 课件 · <a href="./pdfs/04-messages-and-prompts.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
 >
 > 本文由课件 PDF 自动提取整理；截图、图表与完整排版请以原始 PDF 为准。
 
@@ -6,9 +6,7 @@
 
 # 第04章：消息与提示词模板
 
-讲师：尚硅谷-宋红康
-
-官网：尚硅谷
+讲师：宋红康
 
 ## 1、认识消息
 
@@ -704,7 +702,7 @@ MODEL\_NAME = "gpt-5.4-mini" MAX\_PAIRS\_HISTORY = 10 EXIT\_WORD = "quit"
 
 \# 3. 初始化消息列表
 
-messages = \[ &#123; "role":"system", "content":"你是小谷姐姐，尚硅谷教育的数字员工，也是一名耐心、友好的智能助手。我 会用自然、清晰的方式回答用户问题。" &#125; \]
+messages = \[ &#123; "role":"system", "content":"你是小谷姐姐，数字员工，也是一名耐心、友好的智能助手。我 会用自然、清晰的方式回答用户问题。" &#125; \]
 
 \# 4. 启动提示
 

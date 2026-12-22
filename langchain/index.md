@@ -4,7 +4,7 @@ import { withBase } from 'vitepress'
 
 # LangChain 教程
 
-> 本部分收录尚硅谷 LangChain 1.x 系列课程课件（共 10 章，PDF 版），围绕 Agent 开发主线，覆盖模型调用、提示词、工具、结构化输出、中间件、记忆与 RAG 等核心主题。
+> 本部分收录示例机构 LangChain 1.x 系列课程课件（共 10 章，PDF 版），围绕 Agent 开发主线，覆盖模型调用、提示词、工具、结构化输出、中间件、记忆与 RAG 等核心主题。
 
 课件正文已转为 Markdown 页面并纳入站点全文检索，可直接在浏览器中阅读、搜索；原始 PDF 仍保留供对照下载。
 

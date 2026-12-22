@@ -1,12 +1,11 @@
-> 尚硅谷 LangChain 1.x 课件 · <a href="./pdfs/10-rag.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
+> LangChain 1.x 课件 · <a href="./pdfs/10-rag.pdf" target="_blank">查看原始 PDF</a> · [返回课程总览](/langchain/)
 >
 > 本文由课件 PDF 自动提取整理；截图、图表与完整排版请以原始 PDF 为准。
 
 <!-- Page 1 -->
 
 # 第10章：RAG（Retrieval）
-讲师：尚硅谷-宋红康
-官网：尚硅谷
+讲师：宋红康
 Retrieval直接翻译过来即“检索”，本章Retrieval模块包括与检索步骤相关的所有内容，例如数据的获
 取、切分、向量化、向量存储、向量检索等模块。
 官方文档地址：https://docs.langchain.com/oss/python/langchain/retrieval
@@ -2962,16 +2961,16 @@ html_string = """
 
 <!-- Page 44 -->
 
-[Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！'&#125;, page_content='欢迎来到尚硅谷！'),
-Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！'&#125;, page_content='尚硅谷是专门培训IT技术方
+[Document(metadata=&#123;'标题1': '欢迎来到示例机构！'&#125;, page_content='欢迎来到示例机构！'),
+Document(metadata=&#123;'标题1': '欢迎来到示例机构！'&#125;, page_content='示例机构是专门培训IT技术方
 向'),
-Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！', '标题2': '尚硅谷老师简介'&#125;,
-page_content='尚硅谷老师简介'),
-Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！', '标题2': '尚硅谷老师简介'&#125;,
-page_content='尚硅谷老师拥有多年教学经验，都是从一线互联网下来'),
-Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！', '标题2': '尚硅谷老师简介', '标题3': '尚硅谷北
-京校区'&#125;, page_content='尚硅谷北京校区'),
-Document(metadata=&#123;'标题1': '欢迎来到尚硅谷！', '标题2': '尚硅谷老师简介', '标题3': '尚硅谷北
+Document(metadata=&#123;'标题1': '欢迎来到示例机构！', '标题2': '示例机构老师简介'&#125;,
+page_content='示例机构老师简介'),
+Document(metadata=&#123;'标题1': '欢迎来到示例机构！', '标题2': '示例机构老师简介'&#125;,
+page_content='示例机构老师拥有多年教学经验，都是从一线互联网下来'),
+Document(metadata=&#123;'标题1': '欢迎来到示例机构！', '标题2': '示例机构老师简介', '标题3': '示例机构北
+京校区'&#125;, page_content='示例机构北京校区'),
+Document(metadata=&#123;'标题1': '欢迎来到示例机构！', '标题2': '示例机构老师简介', '标题3': '示例机构北
 京校区'&#125;, page_content='北京校区位于宏福科技园区')]
 说明：
 标题下文本内容所属标题的层级信息保存在元数据中。
@@ -2984,12 +2983,12 @@ CodeTextSplitter是一个 专为代码文件 设计的文本分割器（Text Spl
 辑的完整性。
 与递归文本分割器（如RecursiveCharacterTextSplitter）不同，CodeTextSplitter 针对代码的特性进行
 了优化， 避免在函数或类的中间截断 。
-        &lt;h1>欢迎来到尚硅谷！&lt;/h1>
-        &lt;p>尚硅谷是专门培训IT技术方向&lt;/p>
+        &lt;h1>欢迎来到示例机构！&lt;/h1>
+        &lt;p>示例机构是专门培训IT技术方向&lt;/p>
         &lt;div>
-            &lt;h2>尚硅谷老师简介&lt;/h2>
-            &lt;p>尚硅谷老师拥有多年教学经验，都是从一线互联网下来&lt;/p>
-            &lt;h3>尚硅谷北京校区&lt;/h3>
+            &lt;h2>示例机构老师简介&lt;/h2>
+            &lt;p>示例机构老师拥有多年教学经验，都是从一线互联网下来&lt;/p>
+            &lt;h3>示例机构北京校区&lt;/h3>
             &lt;p>北京校区位于宏福科技园区&lt;/p>
         &lt;/div>
     &lt;/div>
