@@ -30,4 +30,12 @@ features:
     details: 数据分析概述、Numpy 科学计算、Pandas 数据处理与清洗、Matplotlib/Seaborn 可视化，以及房地产市场洞察项目实战。
     link: /data-analysis/01-overview
     linkText: 开始阅读
+  - title: LangChain
+    details: 尚硅谷 LangChain 1.x 系列课件，涵盖模型调用、LangSmith、提示词模板、工具、结构化输出、智能体、中间件、记忆与 RAG。
+    link: /langchain/
+    linkText: 查看课件
+  - title: LangGraph
+    details: 从环境配置到状态图、控制流、持久化与记忆、中断与部署、流式执行与子图，配套示例与 Runtime 交互运行图。
+    link: /langgraph/
+    linkText: 开始阅读
 ---

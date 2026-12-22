@@ -13,6 +13,10 @@ export default defineConfig({
   markdown: {
     math: true
   },
+  // 备份草稿不参与站点构建
+  srcExclude: ['langgraph/_backup/**'],
+  // 课件示例中的 localhost 地址无需做死链检查
+  ignoreDeadLinks: 'localhostLinks',
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -22,6 +26,8 @@ export default defineConfig({
       { text: '机器学习', link: '/ml/01-overview' },
       { text: '深度学习', link: '/deep-learning/01-overview' },
       { text: 'NLP', link: '/nlp/01-introduction' },
+      { text: 'LangChain', link: '/langchain/' },
+      { text: 'LangGraph', link: '/langgraph/' },
     ],
 
     sidebar: {
@@ -89,6 +95,39 @@ export default defineConfig({
             { text: '用 PyTorch 进行深度学习', link: '/deep-learning/07-pytorch-practice' },
             { text: '卷积神经网络', link: '/deep-learning/08-cnn' },
             { text: '循环神经网络', link: '/deep-learning/09-rnn' }
+          ]
+        }
+      ],
+      '/langchain/': [
+        {
+          text: 'LangChain 教程',
+          items: [
+            { text: '课程总览与课件目录', link: '/langchain/' },
+            { text: '01. LangChain 概述', link: '/langchain/01-overview' },
+            { text: '02. 模型的创建与调用', link: '/langchain/02-model-creation' },
+            { text: '03. LangSmith 的使用', link: '/langchain/03-langsmith' },
+            { text: '04. Message 与提示词模板', link: '/langchain/04-messages-and-prompts' },
+            { text: '05. Tools', link: '/langchain/05-tools' },
+            { text: '06. 结构化输出', link: '/langchain/06-structured-output' },
+            { text: '07. 智能体', link: '/langchain/07-agents' },
+            { text: '08. 中间件', link: '/langchain/08-middleware' },
+            { text: '09. 上下文与记忆', link: '/langchain/09-context-and-memory' },
+            { text: '10. RAG', link: '/langchain/10-rag' }
+          ]
+        }
+      ],
+      '/langgraph/': [
+        {
+          text: 'LangGraph 教程',
+          items: [
+            { text: '课程总览', link: '/langgraph/' },
+            { text: '00. 环境配置', link: '/langgraph/00-environment' },
+            { text: '01. LangGraph 基础入门', link: '/langgraph/01-fundamentals' },
+            { text: '02. 控制流与节点执行', link: '/langgraph/02-control-flow' },
+            { text: '03. 持久化与记忆管理', link: '/langgraph/03-persistence' },
+            { text: '04. 中断、工具与部署', link: '/langgraph/04-interrupt-tools-deploy' },
+            { text: '05. 高级特性', link: '/langgraph/05-advanced' },
+            { text: 'Runtime 运行图（交互演示）', link: '/langgraph/06-runtime-viz' }
           ]
         }
       ],
